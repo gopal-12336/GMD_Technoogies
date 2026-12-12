@@ -1,456 +1,165 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GMD Technologies | Custom Websites, ERP Portals & Android Apps</title>
-  <meta name="description" content="GMD Technologies builds custom websites, school & hospital management portals, Android apps, and field survey intelligence platforms in Chhatarpur, Madhya Pradesh." />
-  <link rel="icon" type="image/png" href="GMD_technologies_logo.png" />
+  <title>GMD Technologies | Web, App & Market Research Solutions</title>
+  <link rel="icon" type="image/png" href="./GMD_technologies_logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- Navigation -->
+  <!-- Custom Rocket Cursor -->
+  <div id="rocketCursor" class="rocket-cursor">🚀</div>
+
+  <!-- Rocket Launch Shutter Intro -->
+  <div id="shutter" class="shutter">
+    <div class="shutter-stars"></div>
+    <div class="shutter-content" id="shutterContent">
+      <div class="logo-ring">
+        <img src="./GMD_technologies_logo.png" alt="GMD Technologies" class="shutter-logo" />
+      </div>
+      <h2 class="shutter-title">GMD TECHNOLOGIES</h2>
+      <p class="shutter-sub">Launching Digital Universe...</p>
+      <div class="thruster-flame">🔥</div>
+    </div>
+  </div>
+
+  <!-- Universe Background (Stars, Shooting Stars & Moon) -->
+  <div class="universe-bg">
+    <canvas id="starfield"></canvas>
+    <div class="moon"></div>
+    <div class="nebula glow-1"></div>
+    <div class="nebula glow-2"></div>
+  </div>
+
+  <!-- Header -->
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#" class="brand">
-        <img src="GMD_technologies_logo.png" alt="GMD Technologies Logo" class="brand-logo" />
-        <div class="brand-text">
-          <span class="brand-name">GMD Technologies</span>
-          <span class="brand-tag" data-en="Digital & Data Solutions" data-hi="डिजिटल एवं डेटा समाधान">Digital & Data Solutions</span>
-        </div>
+        <img src="./GMD_technologies_logo.png" alt="GMD Logo" class="nav-logo" />
+        <span class="nav-brand-text">GMD Technologies</span>
       </a>
-
-      <nav class="nav-links" id="navLinks">
-        <a href="#services" data-en="Services" data-hi="सेवाएं">Services</a>
-        <a href="#portfolio" data-en="Live Work" data-hi="प्रोजेक्ट्स">Live Work</a>
-        <a href="#sandbox" data-en="Live Demo" data-hi="लाइव डेमो">Live Demo</a>
-        <a href="#calculator" data-en="Cost Estimator" data-hi="लागत कैलकुलेटर">Cost Estimator</a>
-        <a href="#contact" data-en="Contact" data-hi="संपर्क करें">Contact</a>
-      </nav>
-
-      <div class="nav-actions">
-        <button id="langToggle" class="icon-btn" title="Switch Language">हिंदी</button>
-        <button id="themeToggle" class="icon-btn" title="Toggle Dark/Light Mode">🌙</button>
-        <button id="menuBtn" class="menu-btn" aria-label="Menu">☰</button>
-      </div>
+      <a href="https://wa.me/916264728320?text=Hello%20GMD%20Technologies,%20mujhe%20service%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" class="btn-glow">
+        WhatsApp Us 💬
+      </a>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div class="hero-content">
-        <span class="badge" data-en="🚀 From GMD Research to Full-Stack Tech Partner" data-hi="🚀 GMD रिसर्च से अब आपका संपूर्ण टेक पार्टनर">🚀 From GMD Research to Full-Stack Tech Partner</span>
-        <h1 data-en="Custom Websites, Institutional ERPs & Android Apps Built for Growth." data-hi="बिजनेस वेबसाइट, स्कूल-अस्पताल पोर्टल और एंड्रॉइड ऐप्स — अब आपके बजट में।">
-          Custom Websites, Institutional ERPs & Android Apps Built for Growth.
-        </h1>
-        <p class="hero-sub" data-en="We empower schools, hospitals, and growing businesses across Madhya Pradesh with fast websites, GPS-verified staff portals, parent apps, and data-driven market intelligence." data-hi="हम मध्य प्रदेश के स्कूलों, अस्पतालों और व्यवसायों को आधुनिक वेबसाइट, GPS स्टाफ पोर्टल, पेरेंट ऐप और डेटा-आधारित मार्केट रिसर्च समाधान प्रदान करते हैं।">
-          We empower schools, hospitals, and growing businesses across Madhya Pradesh with fast websites, GPS-verified staff portals, parent apps, and data-driven market intelligence.
-        </p>
-        <div class="hero-cta">
-          <a href="#calculator" class="btn btn-primary" data-en="Calculate Project Cost" data-hi="प्रोजेक्ट लागत जानें">Calculate Project Cost</a>
-          <a href="#portfolio" class="btn btn-outline" data-en="Explore Live Projects" data-hi="लाइव प्रोजेक्ट्स देखें">Explore Live Projects</a>
-        </div>
+  <!-- Main Content -->
+  <main class="container main-wrapper">
 
-        <div class="trust-stats">
-          <div class="stat-item">
-            <strong>213+</strong>
-            <span data-en="Retail Shops Audited" data-hi="रिटेल शॉप्स सर्वे">Retail Shops Audited</span>
-          </div>
-          <div class="stat-item">
-            <strong>100%</strong>
-            <span data-en="Client Data Ownership" data-hi="क्लाइंट डेटा सुरक्षा">Client Data Ownership</span>
-          </div>
-          <div class="stat-item">
-            <strong>5+</strong>
-            <span data-en="Districts Covered" data-hi="जिलों में कार्य">Districts Covered</span>
-          </div>
-        </div>
-      </div>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="pill-badge">✨ Sabse Kam Dam Mein Best Digital & Research Services</div>
+      <h1 class="magic-title" id="magicTitle" data-text="GMD Technologies">
+        GMD Technologies
+      </h1>
+      <p class="hero-tagline">
+        Web Development • Android App Development • Market Research & Field Survey
+      </p>
+      <p class="hero-desc">
+        Hum aapke business, school, hospital aur startup ke liye modern <strong>Websites</strong>, <strong>Mobile Apps</strong> banate hain aur ground-level <strong>Market Research & Surveys</strong> conduct karate hain — sabse kam dam mein best quality ke saath.
+      </p>
+    </section>
 
-      <div class="hero-card">
-        <div class="card-header">
-          <span class="dot red"></span>
-          <span class="dot yellow"></span>
-          <span class="dot green"></span>
-          <span class="card-title">GMD Ecosystem Overview</span>
-        </div>
-        <div class="ecosystem-list">
-          <div class="eco-row">
-            <span class="eco-icon">🏫</span>
-            <div>
-              <strong>3-in-1 School Digital Suite</strong>
-              <p>Public Website + GPS Staff Payroll + Parent Fee App</p>
-            </div>
-            <span class="status-pill live">LIVE</span>
-          </div>
-          <div class="eco-row">
-            <span class="eco-icon">🏥</span>
-            <div>
-              <strong>Hospital & Clinic Booking System</strong>
-              <p>Bilingual Web Portal + Doctor Profiles + Online OPD</p>
-            </div>
-            <span class="status-pill live">LIVE</span>
-          </div>
-          <div class="eco-row">
-            <span class="eco-icon">📍</span>
-            <div>
-              <strong>Surveykshan Field Intelligence</strong>
-              <p>Live GPS Lock + 4-Photo Verification + PDF/Excel Reports</p>
-            </div>
-            <span class="status-pill live">ACTIVE</span>
-          </div>
-          <div class="eco-row">
-            <span class="eco-icon">📱</span>
-            <div>
-              <strong>Android APK & Play Store Packaging</strong>
-              <p>Turn any web portal into a fast Android mobile app</p>
-            </div>
-            <span class="status-pill ready">READY</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+    <!-- Dropdown Sections (Services & About) -->
+    <section class="dropdown-section">
+      <p class="section-hint">👇 Details dekhne ke liye niche kisi bhi heading par click karein</p>
 
-  <!-- Services Section -->
-  <section id="services" class="section">
-    <div class="container">
-      <div class="section-head">
-        <h2 data-en="Our Core Solutions" data-hi="हमारी प्रमुख सेवाएं">Our Core Solutions</h2>
-        <p data-en="End-to-end digital systems engineered for reliability, zero server bloat, and easy daily use." data-hi="आसान उपयोग और भरोसेमंद तकनीक के साथ संपूर्ण डिजिटल समाधान।">
-          End-to-end digital systems engineered for reliability, zero server bloat, and easy daily use.
-        </p>
-      </div>
-
-      <div class="grid-4">
-        <div class="service-card">
-          <div class="s-icon">🌐</div>
-          <h3 data-en="Custom Business Websites" data-hi="कस्टम बिजनेस वेबसाइट">Custom Business Websites</h3>
-          <p data-en="Fast, mobile-first bilingual websites (English + Hindi) with custom domains, SEO, and instant WhatsApp lead capture." data-hi="कस्टम डोमेन, SEO और व्हाट्सएप लीड सिस्टम के साथ तेज़ और मोबाइल-फ्रेंडली द्विभाषी वेबसाइट।">
-            Fast, mobile-first bilingual websites (English + Hindi) with custom domains, SEO, and instant WhatsApp lead capture.
+      <!-- Dropdown 1: Web Development -->
+      <div class="accordion-card active">
+        <button class="accordion-header" onclick="toggleAccordion(this)">
+          <div class="acc-left">
+            <span class="acc-icon">🌐</span>
+            <span>Website Development (Business, School & Hospital)</span>
+          </div>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>
+            Fast, mobile-friendly aur attractive websites jo aapke brand ko online pehchan dilati hain. Custom domain, WhatsApp integration, admin control aur modern design — sab kuch sabse kam dam mein available hai.
           </p>
-          <div class="price-tag">Starting ₹4,999</div>
-          <button class="btn-link" onclick="quickInquire('Custom Business Website')">Get Quote →</button>
         </div>
+      </div>
 
-        <div class="service-card">
-          <div class="s-icon">⚙️</div>
-          <h3 data-en="School & Hospital ERPs" data-hi="स्कूल और अस्पताल पोर्टल">School & Hospital ERPs</h3>
-          <p data-en="Complete admin dashboards: Selfie & GPS staff attendance, salary slips, student fee receipts, report cards, and OPD booking." data-hi="सेल्फी और GPS स्टाफ अटेंडेंस, सैलरी स्लिप, फीस रसीद, रिजल्ट कार्ड और OPD बुकिंग डैशबोर्ड।">
-            Complete admin dashboards: Selfie & GPS staff attendance, salary slips, student fee receipts, report cards, and OPD booking.
+      <!-- Dropdown 2: App Development -->
+      <div class="accordion-card">
+        <button class="accordion-header" onclick="toggleAccordion(this)">
+          <div class="acc-left">
+            <span class="acc-icon">📱</span>
+            <span>Android App Development</span>
+          </div>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>
+            Aapke business, coaching, school ya service ke liye smooth aur lightweight Android mobile apps. Customers aur staff ke phone mein direct aapke brand ka app — bina kisi heavy kharch ke.
           </p>
-          <div class="price-tag">3-in-1 Ecosystem</div>
-          <button class="btn-link" onclick="quickInquire('School / Hospital Management Portal')">Get Quote →</button>
         </div>
+      </div>
 
-        <div class="service-card">
-          <div class="s-icon">📲</div>
-          <h3 data-en="Android App Development" data-hi="एंड्रॉइड ऐप डेवलपमेंट">Android App Development</h3>
-          <p data-en="Dedicated Android apps for parents, patients, and field teams with push notifications, offline caching, and clean branding." data-hi="पेरेंट्स, मरीजों और फील्ड टीम के लिए कस्टम ब्रांडेड एंड्रॉइड मोबाइल ऐप्स।">
-            Dedicated Android apps for parents, patients, and field teams with push notifications, offline caching, and clean branding.
+      <!-- Dropdown 3: Market Research & Survey -->
+      <div class="accordion-card">
+        <button class="accordion-header" onclick="toggleAccordion(this)">
+          <div class="acc-left">
+            <span class="acc-icon">📊</span>
+            <span>Market Research & Ground Survey</span>
+          </div>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>
+            GPS-verified field surveys, shop census, customer feedback aur data analysis. Sahi data ke saath apne business ko aage badhayein—hamari team accurate ground reports taiyar karti hai.
           </p>
-          <div class="price-tag">Custom APK / Store</div>
-          <button class="btn-link" onclick="quickInquire('Android Mobile App')">Get Quote →</button>
         </div>
+      </div>
 
-        <div class="service-card">
-          <div class="s-icon">📊</div>
-          <h3 data-en="Market Research & MSME Audits" data-hi="मार्केट रिसर्च एवं डेटा एनालिटिक्स">Market Research & MSME Audits</h3>
-          <p data-en="Geo-tagged retail censuses, booth-level field surveys via Surveykshan, Power BI dashboards, and MSME ZED facilitation." data-hi="Surveykshan द्वारा GPS फील्ड सर्वे, रिटेल ऑडिट, Power BI डैशबोर्ड और MSME ZED मार्गदर्शन।">
-            Geo-tagged retail censuses, booth-level field surveys via Surveykshan, Power BI dashboards, and MSME ZED facilitation.
+      <!-- Dropdown 4: About GMD Technologies -->
+      <div class="accordion-card">
+        <button class="accordion-header" onclick="toggleAccordion(this)">
+          <div class="acc-left">
+            <span class="acc-icon">🚀</span>
+            <span>About GMD Technologies — Kyun Chune Humein?</span>
+          </div>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          <p>
+            <strong>GMD Technologies</strong> ek trusted digital aur research partner hai jo har chhote-bade business ko digital banana chahta hai. Hamara focus simple hai: <strong>High Quality Kaam, Fast Delivery, 100% Transparency aur Sabse Kam Dam</strong>. Chahe aapko nayi website banwani ho, app launch karna ho ya market survey karana ho—hum har step par aapke saath hain.
           </p>
-          <div class="price-tag">Enterprise / District</div>
-          <button class="btn-link" onclick="quickInquire('Market Research & Field Survey')">Get Quote →</button>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Live Portfolio Section -->
-  <section id="portfolio" class="section bg-alt">
-    <div class="container">
-      <div class="section-head">
-        <h2 data-en="Proven Live Deployments" data-hi="हमारे लाइव प्रोजेक्ट्स (Proof of Work)">Proven Live Deployments</h2>
-        <p data-en="Real platforms running daily for schools, hospitals, and field teams in Chhatarpur & Madhya Pradesh." data-hi="छतरपुर और मध्य प्रदेश के स्कूलों, अस्पतालों और फील्ड टीमों द्वारा प्रतिदिन उपयोग किए जा रहे लाइव सिस्टम।">
-          Real platforms running daily for schools, hospitals, and field teams in Chhatarpur & Madhya Pradesh.
-        </p>
-      </div>
+    <!-- Contact Card -->
+    <section class="contact-section">
+      <div class="contact-card">
+        <h2>Apna Project Aaj Hi Shuru Karein</h2>
+        <p>Sabse kam dam mein best service ke liye abhi call, WhatsApp ya email karein:</p>
 
-      <div class="filter-bar">
-        <button class="filter-btn active" data-filter="all">All Projects</button>
-        <button class="filter-btn" data-filter="school">Schools</button>
-        <button class="filter-btn" data-filter="health">Healthcare</button>
-        <button class="filter-btn" data-filter="data">Survey & Data</button>
-      </div>
-
-      <div class="grid-2" id="portfolioGrid">
-        <!-- Project 1 -->
-        <div class="project-card" data-category="school">
-          <div class="project-top">
-            <span class="cat-badge">Education Ecosystem</span>
-            <span class="loc-tag">Gulganj, Chhatarpur</span>
-          </div>
-          <h3>Future Build English School (FBES)</h3>
-          <p>Complete 3-part digital transformation: Public website (<code>future_build.in</code>), Staff GPS & Selfie Attendance + Payroll portal, and Parent-Student Fee & Result portal.</p>
-          <ul class="feature-tags">
-            <li>Selfie + GPS Punch</li>
-            <li>Auto Salary Slip</li>
-            <li>Fee & Marks Portal</li>
-            <li>Android App</li>
-          </ul>
-          <div class="project-actions">
-            <a href="https://gopal-12336.github.io/future_build.in/" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Visit Live Site ↗</a>
-            <button class="btn btn-sm btn-outline" onclick="openSandbox('school')">Preview Portal Demo</button>
-          </div>
-        </div>
-
-        <!-- Project 2 -->
-        <div class="project-card" data-category="health">
-          <div class="project-top">
-            <span class="cat-badge">Healthcare Platform</span>
-            <span class="loc-tag">Chhatarpur, MP</span>
-          </div>
-          <h3>Metro City Hospital Digital Portal</h3>
-          <p>Bilingual (English/Hindi) hospital web platform featuring specialist profiles, department dropdowns, machinery & facility showcase, multi-branch maps, and online ₹200 OPD appointment booking.</p>
-          <ul class="feature-tags">
-            <li>English / हिंदी Switch</li>
-            <li>Online OPD Booking</li>
-            <li>Multi-Branch Maps</li>
-            <li>Emergency Direct Call</li>
-          </ul>
-          <div class="project-actions">
-            <button class="btn btn-sm btn-primary" onclick="openSandbox('hospital')">Preview Hospital Demo</button>
-            <button class="btn btn-sm btn-outline" onclick="quickInquire('Hospital Website Like Metro City')">Build Similar Site</button>
-          </div>
-        </div>
-
-        <!-- Project 3 -->
-        <div class="project-card" data-category="data">
-          <div class="project-top">
-            <span class="cat-badge">Proprietary SaaS</span>
-            <span class="loc-tag">Madhya Pradesh</span>
-          </div>
-          <h3>Surveykshan Field Intelligence Platform</h3>
-          <p>Field and booth-level data collection software with mandatory GPS coordinate locking, 4-angle live camera photo proof, surveyor tracking, and one-click Excel & PDF report generation.</p>
-          <ul class="feature-tags">
-            <li>Live GPS Lock</li>
-            <li>4-Photo Camera Proof</li>
-            <li>Auto PDF/Excel Export</li>
-            <li>Admin Control</li>
-          </ul>
-          <div class="project-actions">
-            <button class="btn btn-sm btn-primary" onclick="openSandbox('survey')">Test Surveykshan Demo</button>
-            <button class="btn btn-sm btn-outline" onclick="quickInquire('Surveykshan Field Survey System')">Request Access</button>
-          </div>
-        </div>
-
-        <!-- Project 4 -->
-        <div class="project-card" data-category="data">
-          <div class="project-top">
-            <span class="cat-badge">Market Intelligence</span>
-            <span class="loc-tag">5 Districts (Bundelkhand)</span>
-          </div>
-          <h3>Multi-District Retail Shop Census (213+ Outlets)</h3>
-          <p>Ground-level commercial mapping and retail audit across Chhatarpur, Panna, Ajaygarh, Chitrakoot, and Laundi—delivering structured market insights and Power BI visual analytics.</p>
-          <ul class="feature-tags">
-            <li>213+ Shops Mapped</li>
-            <li>Power BI Dashboards</li>
-            <li>MSME ZED Certified</li>
-            <li>Field Verification</li>
-          </ul>
-          <div class="project-actions">
-            <button class="btn btn-sm btn-outline" onclick="quickInquire('District Market Survey & Retail Census')">Commission a Survey</button>
-          </div>
+        <div class="contact-buttons">
+          <a href="tel:+916264728320" class="c-btn call">
+            📞 Call: +91 6264728320
+          </a>
+          <a href="https://wa.me/916264728320?text=Hello%20GMD%20Technologies,%20mujhe%20website/app/survey%20banwana%20hai." target="_blank" class="c-btn whatsapp">
+            💬 WhatsApp: 6264728320
+          </a>
+          <a href="mailto:webdev@gmdtech.in" class="c-btn email">
+            ✉️ Email: webdev@gmdtech.in
+          </a>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Interactive Live Sandbox -->
-  <section id="sandbox" class="section">
-    <div class="container">
-      <div class="section-head">
-        <h2 data-en="Interactive Software Sandbox" data-hi="लाइव सॉफ्टवेयर डेमो टेस्ट करें">Interactive Software Sandbox</h2>
-        <p data-en="Click below to test how our dashboards work on mobile and desktop—no login required." data-hi="नीचे क्लिक करके देखें कि हमारे डैशबोर्ड मोबाइल और कंप्यूटर पर कैसे काम करते हैं।">
-          Click below to test how our dashboards work on mobile and desktop—no login required.
-        </p>
-      </div>
-
-      <div class="sandbox-box">
-        <div class="sandbox-tabs">
-          <button class="sb-tab active" onclick="switchSandbox('school', this)">🏫 School Attendance & Fee</button>
-          <button class="sb-tab" onclick="switchSandbox('hospital', this)">🏥 Hospital OPD Booking</button>
-          <button class="sb-tab" onclick="switchSandbox('survey', this)">📍 Surveykshan GPS Capture</button>
-        </div>
-
-        <div class="sandbox-screen" id="sandboxScreen">
-          <!-- Populated dynamically by app.js -->
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Interactive Project Cost Calculator -->
-  <section id="calculator" class="section bg-alt">
-    <div class="container">
-      <div class="section-head">
-        <h2 data-en="Instant Project Cost Estimator" data-hi="प्रोजेक्ट लागत कैलकुलेटर">Instant Project Cost Estimator</h2>
-        <p data-en="Select the features you need and get an instant ballpark estimate with timeline." data-hi="अपनी आवश्यकता के अनुसार फीचर्स चुनें और तुरंत अनुमानित बजट और समय जानें।">
-          Select the features you need and get an instant ballpark estimate with timeline.
-        </p>
-      </div>
-
-      <div class="calc-grid">
-        <div class="calc-options">
-          <label class="check-card">
-            <input type="checkbox" class="calc-item" value="5000" data-days="4" data-name="Custom Responsive Website (5 Pages)" checked />
-            <div class="check-info">
-              <strong>Custom Responsive Website (5 Pages)</strong>
-              <span>Mobile-friendly design, gallery, contact & WhatsApp integration</span>
-            </div>
-            <span class="check-price">₹5,000</span>
-          </label>
-
-          <label class="check-card">
-            <input type="checkbox" class="calc-item" value="2000" data-days="2" data-name="Bilingual English + Hindi Toggle" />
-            <div class="check-info">
-              <strong>Bilingual English + Hindi Toggle</strong>
-              <span>One-click full-site language translation for local audiences</span>
-            </div>
-            <span class="check-price">₹2,000</span>
-          </label>
-
-          <label class="check-card">
-            <input type="checkbox" class="calc-item" value="7000" data-days="5" data-name="Admin & Staff Management Portal" />
-            <div class="check-info">
-              <strong>Admin / Staff Management Portal</strong>
-              <span>GPS + Selfie attendance, leave approvals, payroll & database sync</span>
-            </div>
-            <span class="check-price">₹7,000</span>
-          </label>
-
-          <label class="check-card">
-            <input type="checkbox" class="calc-item" value="6000" data-days="4" data-name="Student / Patient Portal & Online Payment" />
-            <div class="check-info">
-              <strong>Student / Patient Portal + Payment Gateway</strong>
-              <span>Digital fee receipts, marksheets, or ₹200 OPD appointment booking</span>
-            </div>
-            <span class="check-price">₹6,000</span>
-          </label>
-
-          <label class="check-card">
-            <input type="checkbox" class="calc-item" value="3500" data-days="3" data-name="Dedicated Android App (APK)" />
-            <div class="check-info">
-              <strong>Dedicated Android App (APK)</strong>
-              <span>Custom branded Android application for phones & tablets</span>
-            </div>
-            <span class="check-price">₹3,500</span>
-          </label>
-        </div>
-
-        <div class="calc-summary">
-          <h3>Your Estimated Package</h3>
-          <div class="est-amount">
-            <span class="currency">₹</span><span id="totalCost">5,000</span>
-          </div>
-          <p class="est-meta">Estimated Delivery: <strong id="totalDays">4 Days</strong> • Zero Monthly Server Fee</p>
-
-          <ul class="selected-list" id="selectedList">
-            <li>✓ Custom Responsive Website (5 Pages)</li>
-          </ul>
-
-          <div class="calc-inputs">
-            <input type="text" id="clientOrg" placeholder="Your School / Hospital / Business Name" />
-          </div>
-
-          <button class="btn btn-primary full-width" onclick="sendEstimateWhatsApp()">
-            Send Estimate on WhatsApp 💬
-          </button>
-          <p class="small-note">*Domain registration (~₹600–₹900/yr) billed at actuals.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- About & Contact Section -->
-  <section id="contact" class="section">
-    <div class="container contact-grid">
-      <div class="about-box">
-        <span class="badge">About GMD Technologies</span>
-        <h2>Built in Bundelkhand, Engineered for Scale.</h2>
-        <p>
-          Founded by <strong>Ramgopal Goswami</strong> in Chhatarpur, Madhya Pradesh, <strong>GMD Technologies</strong> (formerly GMD Research) bridges ground-level business intelligence with modern software engineering.
-        </p>
-        <div class="credentials">
-          <div class="cred-item">✅ <strong>MSME Sustainable (ZED) Facilitator</strong></div>
-          <div class="cred-item">✅ <strong>Power BI & Data Analytics Certified</strong></div>
-          <div class="cred-item">✅ <strong>100% Ownership: Your Domain, Your Data</strong></div>
-        </div>
-        <div class="direct-contact">
-          <p>📍 <strong>Base:</strong> Bijawar Block / Chhatarpur, Madhya Pradesh</p>
-          <p>🌐 <strong>Portfolio:</strong> GitHub & Cloud-Deployed Systems</p>
-        </div>
-      </div>
-
-      <form class="contact-form" id="inquiryForm">
-        <h3>Start Your Digital Project</h3>
-        <p>Fill out your details below—we respond within 2 hours.</p>
-
-        <div class="form-group">
-          <label>Your Name *</label>
-          <input type="text" id="leadName" required placeholder="e.g., Dr. R. K. Soni / Principal Verma" />
-        </div>
-
-        <div class="form-group">
-          <label>Phone / WhatsApp Number *</label>
-          <input type="tel" id="leadPhone" required placeholder="e.g., +91 98XXXXXXXX" />
-        </div>
-
-        <div class="form-group">
-          <label>Organization / Business Name</label>
-          <input type="text" id="leadOrg" placeholder="e.g., Metro City Hospital / St. Xavier School" />
-        </div>
-
-        <div class="form-group">
-          <label>What do you need?</label>
-          <select id="leadService">
-            <option value="School 3-in-1 Website + Portal">School 3-in-1 Website + Staff/Student Portal</option>
-            <option value="Hospital / Clinic Website + OPD Booking">Hospital / Clinic Website + OPD Booking</option>
-            <option value="Custom Business Website">Custom Business Website</option>
-            <option value="Android App Development">Android App Development</option>
-            <option value="Surveykshan / Market Research">Surveykshan / Field Market Research</option>
-          </select>
-        </div>
-
-        <div class="form-group">
-          <label>Project Details (Optional)</label>
-          <textarea id="leadMsg" rows="3" placeholder="Tell us about your requirements..."></textarea>
-        </div>
-
-        <button type="submit" class="btn btn-primary full-width">Submit & Connect on WhatsApp →</button>
-      </form>
-    </div>
-  </section>
+  </main>
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <img src="GMD_technologies_logo.png" alt="GMD Technologies" class="footer-logo" />
-        <span>© 2026 <strong>GMD Technologies</strong> (Growth Management Dynamic). All rights reserved.</span>
-      </div>
-      <div class="footer-links">
-        <a href="#services">Services</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#calculator">Pricing</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </div>
+    <p>© 2026 <strong>GMD Technologies</strong> • Web, App & Market Research Solutions</p>
   </footer>
 
   <script src="app.js"></script>
