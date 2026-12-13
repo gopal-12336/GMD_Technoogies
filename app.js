@@ -1,12 +1,14 @@
+const WHATSAPP_NO = "916264728320";
+
 // 1. Rocket Launch Shutter Intro
 window.addEventListener("load", () => {
   const shutter = document.getElementById("shutter");
   setTimeout(() => {
     shutter.classList.add("launch-up");
-  }, 1400); // 1.4 sec logo dikhane ke baad rocket ki tarah upar jayega
+  }, 1300);
 });
 
-// 2. Custom Rocket Cursor Movement & Sparkle Trail
+// 2. Custom Rocket Cursor Movement
 const rocketCursor = document.getElementById("rocketCursor");
 let lastX = 0;
 let lastY = 0;
@@ -15,7 +17,6 @@ document.addEventListener("mousemove", (e) => {
   rocketCursor.style.left = e.clientX + "px";
   rocketCursor.style.top = e.clientY + "px";
 
-  // Slight tilt based on mouse direction
   const dx = e.clientX - lastX;
   const dy = e.clientY - lastY;
   if (Math.abs(dx) > 1 || Math.abs(dy) > 1) {
@@ -48,12 +49,11 @@ magicTitle.addEventListener("mousemove", (e) => {
   setTimeout(() => spark.remove(), 800);
 });
 
-// 4. Dropdown Accordion Toggle
+// 4. Service Dropdown Accordion Toggle
 function toggleAccordion(btn) {
   const card = btn.parentElement;
   const isOpen = card.classList.contains("active");
 
-  // Close all other dropdowns for clean look
   document.querySelectorAll(".accordion-card").forEach((c) => {
     c.classList.remove("active");
   });
@@ -63,11 +63,41 @@ function toggleAccordion(btn) {
   }
 }
 
-// 5. Animated Universe Starfield Canvas
+// 5. FAQ Accordion Toggle
+function toggleFaq(btn) {
+  const card = btn.parentElement;
+  const isOpen = card.classList.contains("active");
+
+  document.querySelectorAll(".faq-card").forEach((c) => {
+    c.classList.remove("active");
+  });
+
+  if (!isOpen) {
+    card.classList.add("active");
+  }
+}
+
+// 6. Quick Response Bar Handler
+function sendQuickResponse() {
+  const name = document.getElementById("qrName").value.trim() || "Customer";
+  const type = document.getElementById("qrType").value;
+  const msg = `Hello GMD Technologies,\nMera naam *${name}* hai.\nMujhe *${type}* ke baare mein quick response chahiye (1 Week Delivery & Zero Hidden Charges).`;
+  window.open(`https://wa.me/${WHATSAPP_NO}?text=${encodeURIComponent(msg)}`, "_blank");
+}
+
+// 7. Slider Category Click Handler
+function selectCategory(categoryName) {
+  const msg = `Hello GMD Technologies,\nMujhe *${categoryName}* banwani hai (1 Week Delivery + Domain/Hosting/SSL). Please details share karein.`;
+  window.open(`https://wa.me/${WHATSAPP_NO}?text=${encodeURIComponent(msg)}`, "_blank");
+}
+
+// 8. Animated Universe Starfield + Shooting Stars Canvas
 const canvas = document.getElementById("starfield");
 const ctx = canvas.getContext("2d");
 
 let stars = [];
+let shootingStar = null;
+
 function resizeCanvas() {
   canvas.width = window.innerWidth;
   canvas.height = window.innerHeight;
@@ -76,7 +106,7 @@ function resizeCanvas() {
 
 function createStars() {
   stars = [];
-  const count = Math.floor((canvas.width * canvas.height) / 6500);
+  const count = Math.floor((canvas.width * canvas.height) / 6000);
   for (let i = 0; i < count; i++) {
     stars.push({
       x: Math.random() * canvas.width,
@@ -88,9 +118,22 @@ function createStars() {
   }
 }
 
-function animateStars() {
+function spawnShootingStar() {
+  if (!shootingStar && Math.random() < 0.015) {
+    shootingStar = {
+      x: Math.random() * canvas.width * 0.8 + canvas.width * 0.2,
+      y: Math.random() * canvas.height * 0.3,
+      len: Math.random() * 80 + 50,
+      speed: Math.random() * 8 + 7,
+      alpha: 1
+    };
+  }
+}
+
+function animateUniverse() {
   ctx.clearRect(0, 0, canvas.width, canvas.height);
 
+  // Twinkling Stars
   stars.forEach((s) => {
     s.alpha += s.speed;
     if (s.alpha > 1 || s.alpha < 0.15) s.speed = -s.speed;
@@ -101,9 +144,28 @@ function animateStars() {
     ctx.fill();
   });
 
-  requestAnimationFrame(animateStars);
+  // Shooting Star
+  spawnShootingStar();
+  if (shootingStar) {
+    ctx.beginPath();
+    ctx.moveTo(shootingStar.x, shootingStar.y);
+    ctx.lineTo(shootingStar.x - shootingStar.len, shootingStar.y + shootingStar.len * 0.5);
+    ctx.strokeStyle = `rgba(56, 189, 248, ${shootingStar.alpha})`;
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    shootingStar.x -= shootingStar.speed;
+    shootingStar.y += shootingStar.speed * 0.5;
+    shootingStar.alpha -= 0.02;
+
+    if (shootingStar.alpha <= 0) {
+      shootingStar = null;
+    }
+  }
+
+  requestAnimationFrame(animateUniverse);
 }
 
 window.addEventListener("resize", resizeCanvas);
 resizeCanvas();
-animateStars();
+animateUniverse();
