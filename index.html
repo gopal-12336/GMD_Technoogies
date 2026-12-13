@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GMD Technologies | Web, App & Market Research Solutions</title>
+  <title>GMD Technologies | 1 Week Mein Complete Website, App & Survey Solutions</title>
   <link rel="icon" type="image/png" href="./GMD_technologies_logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -17,8 +17,7 @@
 
   <!-- Rocket Launch Shutter Intro -->
   <div id="shutter" class="shutter">
-    <div class="shutter-stars"></div>
-    <div class="shutter-content" id="shutterContent">
+    <div class="shutter-content">
       <div class="logo-ring">
         <img src="./GMD_technologies_logo.png" alt="GMD Technologies" class="shutter-logo" />
       </div>
@@ -43,9 +42,12 @@
         <img src="./GMD_technologies_logo.png" alt="GMD Logo" class="nav-logo" />
         <span class="nav-brand-text">GMD Technologies</span>
       </a>
-      <a href="https://wa.me/916264728320?text=Hello%20GMD%20Technologies,%20mujhe%20service%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" class="btn-glow">
-        WhatsApp Us 💬
-      </a>
+      <div class="nav-right">
+        <span class="quick-badge">⚡ 1 Week Delivery</span>
+        <a href="https://wa.me/916264728320?text=Hello%20GMD%20Technologies,%20mujhe%20website/app%20banwana%20hai." target="_blank" class="btn-glow">
+          Quick Response 💬
+        </a>
+      </div>
     </div>
   </header>
 
@@ -54,83 +56,293 @@
 
     <!-- Hero Section -->
     <section class="hero">
-      <div class="pill-badge">✨ Sabse Kam Dam Mein Best Digital & Research Services</div>
-      <h1 class="magic-title" id="magicTitle" data-text="GMD Technologies">
-        GMD Technologies
-      </h1>
+      <div class="pill-badge">✨ Sabse Kam Dam • Zero Hidden Charges • 1 Hafte Mein Ready</div>
+      <h1 class="magic-title" id="magicTitle">GMD Technologies</h1>
       <p class="hero-tagline">
-        Web Development • Android App Development • Market Research & Field Survey
+        Web Development • Android Apps • Domain, Hosting & SSL • Market Research & Survey
       </p>
       <p class="hero-desc">
-        Hum aapke business, school, hospital aur startup ke liye modern <strong>Websites</strong>, <strong>Mobile Apps</strong> banate hain aur ground-level <strong>Market Research & Surveys</strong> conduct karate hain — sabse kam dam mein best quality ke saath.
+        Hum aapke business ke liye mobile-supportive <strong>Websites</strong>, <strong>Android Apps</strong> banate hain aur <strong>Market Research & Ground Surveys</strong> conduct karate hain — wo bhi <strong>Domain, Hosting aur SSL</strong> ke saath, sirf <strong>1 hafte (7 din)</strong> ke andar!
       </p>
+
+      <!-- 4 Key Trust Pillars -->
+      <div class="trust-pills">
+        <div class="t-pill">⚡ 1 Hafte Mein Complete Website</div>
+        <div class="t-pill">💯 Zero Hidden Charges</div>
+        <div class="t-pill">🔒 Domain + Hosting + SSL Included</div>
+        <div class="t-pill">📱 100% Mobile Supportive UI</div>
+      </div>
+
+      <!-- Instant Quick Response Bar -->
+      <div class="quick-response-box">
+        <div class="qr-header">
+          <span class="live-dot"></span>
+          <strong>Quick Response — Apni Requirement Bhejein (Turant Reply)</strong>
+        </div>
+        <div class="qr-form">
+          <input type="text" id="qrName" placeholder="Aapka Naam / Business Name" />
+          <select id="qrType">
+            <option value="Website Development (1 Week Delivery)">Website Banwani Hai</option>
+            <option value="Android App Development">Android App Banwana Hai</option>
+            <option value="Domain + Hosting + SSL Setup">Domain, Hosting & SSL Chahiye</option>
+            <option value="Market Research & Survey">Market Research / Survey Karana Hai</option>
+          </select>
+          <button onclick="sendQuickResponse()" class="qr-btn">Get Instant Reply 🚀</button>
+        </div>
+      </div>
     </section>
 
-    <!-- Dropdown Sections (Services & About) -->
+    <!-- Dropdown Services & About Section -->
     <section class="dropdown-section">
-      <p class="section-hint">👇 Details dekhne ke liye niche kisi bhi heading par click karein</p>
+      <p class="section-hint">👇 Har service ki detail dekhne ke liye heading par click karein</p>
 
-      <!-- Dropdown 1: Web Development -->
       <div class="accordion-card active">
         <button class="accordion-header" onclick="toggleAccordion(this)">
           <div class="acc-left">
             <span class="acc-icon">🌐</span>
-            <span>Website Development (Business, School & Hospital)</span>
+            <span>1 Week Website Development + Domain, Hosting & SSL</span>
           </div>
           <span class="acc-arrow">▼</span>
         </button>
         <div class="accordion-body">
           <p>
-            Fast, mobile-friendly aur attractive websites jo aapke brand ko online pehchan dilati hain. Custom domain, WhatsApp integration, admin control aur modern design — sab kuch sabse kam dam mein available hai.
+            Sirf <strong>7 din (1 hafte)</strong> ke andar aapki poori website ready! Isme <strong>Domain Name, Fast Hosting, aur Free SSL Security</strong> bhi hum provide karate hain. Har website mobile, tablet aur laptop par makkhan ki tarah chalti hai — bina kisi hidden charge ke.
           </p>
         </div>
       </div>
 
-      <!-- Dropdown 2: App Development -->
       <div class="accordion-card">
         <button class="accordion-header" onclick="toggleAccordion(this)">
           <div class="acc-left">
             <span class="acc-icon">📱</span>
-            <span>Android App Development</span>
+            <span>Android App Development (Sabse Kam Dam Mein)</span>
           </div>
           <span class="acc-arrow">▼</span>
         </button>
         <div class="accordion-body">
           <p>
-            Aapke business, coaching, school ya service ke liye smooth aur lightweight Android mobile apps. Customers aur staff ke phone mein direct aapke brand ka app — bina kisi heavy kharch ke.
+            Apne business, school, coaching, shop ya service ka khud ka Android Mobile App banwayein. Fast speed, clean interface aur direct customer connectivity — sabse kam budget mein best quality ke saath.
           </p>
         </div>
       </div>
 
-      <!-- Dropdown 3: Market Research & Survey -->
       <div class="accordion-card">
         <button class="accordion-header" onclick="toggleAccordion(this)">
           <div class="acc-left">
             <span class="acc-icon">📊</span>
-            <span>Market Research & Ground Survey</span>
+            <span>Market Research & Field Survey Services</span>
           </div>
           <span class="acc-arrow">▼</span>
         </button>
         <div class="accordion-body">
           <p>
-            GPS-verified field surveys, shop census, customer feedback aur data analysis. Sahi data ke saath apne business ko aage badhayein—hamari team accurate ground reports taiyar karti hai.
+            Naya business shuru karne se pehle ya market expansion ke liye accurate ground survey aur customer feedback data paayein. Hum GPS-verified field surveys aur clean data reports taiyar karte hain.
           </p>
         </div>
       </div>
 
-      <!-- Dropdown 4: About GMD Technologies -->
       <div class="accordion-card">
         <button class="accordion-header" onclick="toggleAccordion(this)">
           <div class="acc-left">
-            <span class="acc-icon">🚀</span>
-            <span>About GMD Technologies — Kyun Chune Humein?</span>
+            <span class="acc-icon">🛸</span>
+            <span>About GMD Technologies — Hamari Khaasiyat</span>
           </div>
           <span class="acc-arrow">▼</span>
         </button>
         <div class="accordion-body">
           <p>
-            <strong>GMD Technologies</strong> ek trusted digital aur research partner hai jo har chhote-bade business ko digital banana chahta hai. Hamara focus simple hai: <strong>High Quality Kaam, Fast Delivery, 100% Transparency aur Sabse Kam Dam</strong>. Chahe aapko nayi website banwani ho, app launch karna ho ya market survey karana ho—hum har step par aapke saath hain.
+            <strong>GMD Technologies</strong> ka maqsad har chhote aur bade vyapari ko digital banana hai. Hum na sirf website aur app banate hain, balki <strong>Domain, Hosting, SSL aur Market Research</strong> ka complete solution ek hi jagah dete hain. <strong>Quick Response, 1 Week Delivery aur Zero Hidden Charges</strong> hamari pehchan hai.
           </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Continuous Right-to-Left Website Categories News-Style Slider (Above FAQ) -->
+    <section class="slider-section">
+      <div class="slider-header">
+        <span class="ticker-tag">LIVE CATEGORIES</span>
+        <h3>Aap Konsi Website Banwana Chahte Hain? (Click Karke Chunein)</h3>
+      </div>
+
+      <div class="marquee-wrapper">
+        <div class="marquee-track" id="marqueeTrack">
+          <!-- Set 1 -->
+          <div class="cat-card" onclick="selectCategory('Tour & Travel Website')">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=400&q=75" alt="Tour and Travel" />
+            <div class="cat-title">✈️ Tour & Travel</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Hotel Booking Website')">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=400&q=75" alt="Hotel Booking" />
+            <div class="cat-title">🏨 Hotel Booking</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('E-Commerce Online Store')">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=400&q=75" alt="E-Commerce" />
+            <div class="cat-title">🛒 E-Commerce Store</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('School & College Portal')">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=400&q=75" alt="School & College" />
+            <div class="cat-title">🏫 School & College</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Hospital & Clinic Website')">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=400&q=75" alt="Hospital & Clinic" />
+            <div class="cat-title">🏥 Hospital & Clinic</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Real Estate & Property Website')">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=400&q=75" alt="Real Estate" />
+            <div class="cat-title">🏢 Real Estate & Property</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Restaurant & Cafe Website')">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=400&q=75" alt="Restaurant & Cafe" />
+            <div class="cat-title">🍽️ Restaurant & Cafe</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Coaching & Institute Website')">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=400&q=75" alt="Coaching Institute" />
+            <div class="cat-title">📚 Coaching & Institute</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Gym & Fitness Studio Website')">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=400&q=75" alt="Gym & Fitness" />
+            <div class="cat-title">💪 Gym & Fitness</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Beauty Salon & Spa Website')">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=400&q=75" alt="Salon & Spa" />
+            <div class="cat-title">💇 Salon & Beauty Parlour</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('News & Media Portal')">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=400&q=75" alt="News Portal" />
+            <div class="cat-title">📰 News & Media Portal</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Jewellery & Retail Shop Website')">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=400&q=75" alt="Jewellery & Retail" />
+            <div class="cat-title">💎 Jewellery & Showroom</div>
+          </div>
+
+          <!-- Duplicate Set for Seamless Infinite Right-to-Left Loop -->
+          <div class="cat-card" onclick="selectCategory('Tour & Travel Website')">
+            <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=400&q=75" alt="Tour and Travel" />
+            <div class="cat-title">✈️ Tour & Travel</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Hotel Booking Website')">
+            <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=400&q=75" alt="Hotel Booking" />
+            <div class="cat-title">🏨 Hotel Booking</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('E-Commerce Online Store')">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=400&q=75" alt="E-Commerce" />
+            <div class="cat-title">🛒 E-Commerce Store</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('School & College Portal')">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=400&q=75" alt="School & College" />
+            <div class="cat-title">🏫 School & College</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Hospital & Clinic Website')">
+            <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=400&q=75" alt="Hospital & Clinic" />
+            <div class="cat-title">🏥 Hospital & Clinic</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Real Estate & Property Website')">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=400&q=75" alt="Real Estate" />
+            <div class="cat-title">🏢 Real Estate & Property</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Restaurant & Cafe Website')">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=400&q=75" alt="Restaurant & Cafe" />
+            <div class="cat-title">🍽️ Restaurant & Cafe</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Coaching & Institute Website')">
+            <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=400&q=75" alt="Coaching Institute" />
+            <div class="cat-title">📚 Coaching & Institute</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Gym & Fitness Studio Website')">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=400&q=75" alt="Gym & Fitness" />
+            <div class="cat-title">💪 Gym & Fitness</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Beauty Salon & Spa Website')">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=400&q=75" alt="Salon & Spa" />
+            <div class="cat-title">💇 Salon & Beauty Parlour</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('News & Media Portal')">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=400&q=75" alt="News Portal" />
+            <div class="cat-title">📰 News & Media Portal</div>
+          </div>
+
+          <div class="cat-card" onclick="selectCategory('Jewellery & Retail Shop Website')">
+            <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=400&q=75" alt="Jewellery & Retail" />
+            <div class="cat-title">💎 Jewellery & Showroom</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer FAQ Section (At the End) -->
+    <section class="faq-section">
+      <h2 class="faq-heading">❓ Frequently Asked Questions (FAQ)</h2>
+      <p class="section-hint">Customers ke aam sawal aur unke seedhe jawab</p>
+
+      <div class="faq-card">
+        <button class="faq-header" onclick="toggleFaq(this)">
+          <span>Q1. Website kitne din mein bankar ready ho jati hai?</span>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="faq-body">
+          <p>Aapki complete aur mobile-friendly website sirf <strong>1 hafte (7 din)</strong> ke andar ready hokar live ho jati hai.</p>
+        </div>
+      </div>
+
+      <div class="faq-card">
+        <button class="faq-header" onclick="toggleFaq(this)">
+          <span>Q2. Kya Domain, Hosting aur SSL bhi aap hi dete hain?</span>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="faq-body">
+          <p>Ji haan! Hum aapko <strong>Domain Name, High-Speed Hosting aur SSL Security Certificate</strong> sab kuch ek hi jagah provide karate hain, aapko kahin aur bhatakne ki zarurat nahi hai.</p>
+        </div>
+      </div>
+
+      <div class="faq-card">
+        <button class="faq-header" onclick="toggleFaq(this)">
+          <span>Q3. Kya baad mein koi extra ya hidden charge lagta hai?</span>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="faq-body">
+          <p>Bilkul nahi. Hamari policy <strong>Zero Hidden Charges</strong> ki hai. Jo starting mein bataya jata hai wahi final hota hai—sabse kam dam mein best service.</p>
+        </div>
+      </div>
+
+      <div class="faq-card">
+        <button class="faq-header" onclick="toggleFaq(this)">
+          <span>Q4. Kya website mobile phone par achhe se chalegi?</span>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="faq-body">
+          <p>100%! Hamari har website <strong>Mobile Supportive Best Interface</strong> ke saath banti hai, jo Android, iPhone, Tablet aur Computer sab par ekdam smooth chalti hai.</p>
+        </div>
+      </div>
+
+      <div class="faq-card">
+        <button class="faq-header" onclick="toggleFaq(this)">
+          <span>Q5. Kya aap website ke saath Android App aur Market Survey bhi karte hain?</span>
+          <span class="acc-arrow">▼</span>
+        </button>
+        <div class="faq-body">
+          <p>Ji haan, hum website ke saath-saath <strong>Android App Development</strong> aur ground-level <strong>Market Research & Survey</strong> bhi conduct karate hain.</p>
         </div>
       </div>
     </section>
@@ -139,13 +351,13 @@
     <section class="contact-section">
       <div class="contact-card">
         <h2>Apna Project Aaj Hi Shuru Karein</h2>
-        <p>Sabse kam dam mein best service ke liye abhi call, WhatsApp ya email karein:</p>
+        <p>Quick response aur sabse kam dam mein best service ke liye abhi sampark karein:</p>
 
         <div class="contact-buttons">
           <a href="tel:+916264728320" class="c-btn call">
             📞 Call: +91 6264728320
           </a>
-          <a href="https://wa.me/916264728320?text=Hello%20GMD%20Technologies,%20mujhe%20website/app/survey%20banwana%20hai." target="_blank" class="c-btn whatsapp">
+          <a href="https://wa.me/916264728320?text=Hello%20GMD%20Technologies,%20mujhe%201%20week%20website/app/survey%20ke%20baare%20mein%20baat%20karni%20hai." target="_blank" class="c-btn whatsapp">
             💬 WhatsApp: 6264728320
           </a>
           <a href="mailto:webdev@gmdtech.in" class="c-btn email">
@@ -157,9 +369,14 @@
 
   </main>
 
+  <!-- Floating Quick WhatsApp Button -->
+  <a href="https://wa.me/916264728320?text=Hello%20GMD%20Technologies,%20quick%20response%20chahiye." target="_blank" class="floating-wa" title="Instant WhatsApp Chat">
+    💬 Quick Chat
+  </a>
+
   <!-- Footer -->
   <footer class="footer">
-    <p>© 2026 <strong>GMD Technologies</strong> • Web, App & Market Research Solutions</p>
+    <p>© 2026 <strong>GMD Technologies</strong> • 1 Week Web Delivery • Domain, Hosting & SSL • Apps & Surveys</p>
   </footer>
 
   <script src="app.js"></script>
