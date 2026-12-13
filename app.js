@@ -7,7 +7,19 @@ window.addEventListener("load", () => {
   }, 1100);
 });
 
-// 2. Rocket Cursor
+// 2. Language Switcher (Default English -> Hindi -> English)
+let currentLang = "en";
+function toggleLanguage() {
+  currentLang = currentLang === "en" ? "hi" : "en";
+  const langBtn = document.getElementById("langBtn");
+  langBtn.textContent = currentLang === "en" ? "हिंदी" : "EN";
+
+  document.querySelectorAll("[data-en]").forEach((el) => {
+    el.textContent = el.getAttribute(`data-${currentLang}`);
+  });
+}
+
+// 3. Rocket Cursor
 const rocketCursor = document.getElementById("rocketCursor");
 let lastX = 0, lastY = 0;
 
@@ -25,7 +37,7 @@ document.addEventListener("mousemove", (e) => {
   lastY = e.clientY;
 });
 
-// 3. Magic Sparkle on "GMD Technologies" Hover
+// 4. Magic Sparkle on "GMD Technologies" Hover
 const magicTitle = document.getElementById("magicTitle");
 magicTitle.addEventListener("mousemove", (e) => {
   const spark = document.createElement("span");
@@ -47,7 +59,7 @@ magicTitle.addEventListener("mousemove", (e) => {
   setTimeout(() => spark.remove(), 700);
 });
 
-// 4. Dropdown Accordion
+// 5. Dropdown Accordion
 function toggleDrop(btn) {
   const item = btn.parentElement;
   const wasOpen = item.classList.contains("active");
@@ -61,21 +73,21 @@ function toggleDrop(btn) {
   }
 }
 
-// 5. Slider Category WhatsApp Inquiry
+// 6. Slider Category WhatsApp Inquiry
 function askCategory(cat) {
-  const msg = `Hello GMD Technologies, mujhe *${cat}* banwani hai (1 Week Delivery + Domain, Hosting & SSL). Details share karein.`;
+  const msg = `Hello GMD Technologies, I would like to build a *${cat}* (1-Week Delivery + Domain, Hosting & SSL). Please share details.`;
   window.open(`https://wa.me/${WHATSAPP_NO}?text=${encodeURIComponent(msg)}`, "_blank");
 }
 
-// 6. Quick Response WhatsApp Form
+// 7. Quick Response WhatsApp Form
 function sendWhatsApp() {
-  const name = document.getElementById("userName").value.trim() || "Customer";
+  const name = document.getElementById("userName").value.trim() || "Client";
   const service = document.getElementById("userService").value;
-  const msg = `Hello GMD Technologies, mera naam *${name}* hai. Mujhe *${service}* ke baare mein quick response chahiye.`;
+  const msg = `Hello GMD Technologies, my name is *${name}*. I need a quick response regarding *${service}*.`;
   window.open(`https://wa.me/${WHATSAPP_NO}?text=${encodeURIComponent(msg)}`, "_blank");
 }
 
-// 7. Subtle Background Stars
+// 8. Subtle Background Stars
 const canvas = document.getElementById("starfield");
 const ctx = canvas.getContext("2d");
 let stars = [];
