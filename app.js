@@ -1,17 +1,15 @@
 const WHATSAPP_NO = "916264728320";
 
-// 1. Rocket Launch Shutter Intro
+// 1. Rocket Shutter Launch
 window.addEventListener("load", () => {
-  const shutter = document.getElementById("shutter");
   setTimeout(() => {
-    shutter.classList.add("launch-up");
-  }, 1300);
+    document.getElementById("shutter").classList.add("launch-up");
+  }, 1100);
 });
 
-// 2. Custom Rocket Cursor Movement
+// 2. Rocket Cursor
 const rocketCursor = document.getElementById("rocketCursor");
-let lastX = 0;
-let lastY = 0;
+let lastX = 0, lastY = 0;
 
 document.addEventListener("mousemove", (e) => {
   rocketCursor.style.left = e.clientX + "px";
@@ -27,145 +25,90 @@ document.addEventListener("mousemove", (e) => {
   lastY = e.clientY;
 });
 
-// 3. Magic Sparkle Particles on "GMD Technologies" Hover
+// 3. Magic Sparkle on "GMD Technologies" Hover
 const magicTitle = document.getElementById("magicTitle");
 magicTitle.addEventListener("mousemove", (e) => {
   const spark = document.createElement("span");
-  spark.textContent = ["✨", "⭐", "💫"][Math.floor(Math.random() * 3)];
+  spark.textContent = "✨";
   spark.style.position = "fixed";
-  spark.style.left = e.clientX + (Math.random() * 30 - 15) + "px";
-  spark.style.top = e.clientY + (Math.random() * 30 - 15) + "px";
-  spark.style.fontSize = "14px";
+  spark.style.left = e.clientX + (Math.random() * 24 - 12) + "px";
+  spark.style.top = e.clientY + (Math.random() * 24 - 12) + "px";
+  spark.style.fontSize = "13px";
   spark.style.pointerEvents = "none";
   spark.style.zIndex = "9999";
-  spark.style.transition = "all 0.8s ease-out";
+  spark.style.transition = "all 0.7s ease-out";
   document.body.appendChild(spark);
 
   requestAnimationFrame(() => {
-    spark.style.transform = "translateY(-35px) scale(0.3)";
+    spark.style.transform = "translateY(-28px) scale(0.3)";
     spark.style.opacity = "0";
   });
 
-  setTimeout(() => spark.remove(), 800);
+  setTimeout(() => spark.remove(), 700);
 });
 
-// 4. Service Dropdown Accordion Toggle
-function toggleAccordion(btn) {
-  const card = btn.parentElement;
-  const isOpen = card.classList.contains("active");
+// 4. Dropdown Accordion
+function toggleDrop(btn) {
+  const item = btn.parentElement;
+  const wasOpen = item.classList.contains("active");
 
-  document.querySelectorAll(".accordion-card").forEach((c) => {
-    c.classList.remove("active");
+  document.querySelectorAll(".drop-item").forEach((el) => {
+    el.classList.remove("active");
   });
 
-  if (!isOpen) {
-    card.classList.add("active");
+  if (!wasOpen) {
+    item.classList.add("active");
   }
 }
 
-// 5. FAQ Accordion Toggle
-function toggleFaq(btn) {
-  const card = btn.parentElement;
-  const isOpen = card.classList.contains("active");
-
-  document.querySelectorAll(".faq-card").forEach((c) => {
-    c.classList.remove("active");
-  });
-
-  if (!isOpen) {
-    card.classList.add("active");
-  }
-}
-
-// 6. Quick Response Bar Handler
-function sendQuickResponse() {
-  const name = document.getElementById("qrName").value.trim() || "Customer";
-  const type = document.getElementById("qrType").value;
-  const msg = `Hello GMD Technologies,\nMera naam *${name}* hai.\nMujhe *${type}* ke baare mein quick response chahiye (1 Week Delivery & Zero Hidden Charges).`;
+// 5. Slider Category WhatsApp Inquiry
+function askCategory(cat) {
+  const msg = `Hello GMD Technologies, mujhe *${cat}* banwani hai (1 Week Delivery + Domain, Hosting & SSL). Details share karein.`;
   window.open(`https://wa.me/${WHATSAPP_NO}?text=${encodeURIComponent(msg)}`, "_blank");
 }
 
-// 7. Slider Category Click Handler
-function selectCategory(categoryName) {
-  const msg = `Hello GMD Technologies,\nMujhe *${categoryName}* banwani hai (1 Week Delivery + Domain/Hosting/SSL). Please details share karein.`;
+// 6. Quick Response WhatsApp Form
+function sendWhatsApp() {
+  const name = document.getElementById("userName").value.trim() || "Customer";
+  const service = document.getElementById("userService").value;
+  const msg = `Hello GMD Technologies, mera naam *${name}* hai. Mujhe *${service}* ke baare mein quick response chahiye.`;
   window.open(`https://wa.me/${WHATSAPP_NO}?text=${encodeURIComponent(msg)}`, "_blank");
 }
 
-// 8. Animated Universe Starfield + Shooting Stars Canvas
+// 7. Subtle Background Stars
 const canvas = document.getElementById("starfield");
 const ctx = canvas.getContext("2d");
-
 let stars = [];
-let shootingStar = null;
 
-function resizeCanvas() {
+function resize() {
   canvas.width = window.innerWidth;
   canvas.height = window.innerHeight;
-  createStars();
-}
-
-function createStars() {
   stars = [];
-  const count = Math.floor((canvas.width * canvas.height) / 6000);
-  for (let i = 0; i < count; i++) {
+  const total = Math.floor((canvas.width * canvas.height) / 9000);
+  for (let i = 0; i < total; i++) {
     stars.push({
       x: Math.random() * canvas.width,
       y: Math.random() * canvas.height,
-      radius: Math.random() * 1.6 + 0.3,
-      alpha: Math.random(),
-      speed: Math.random() * 0.02 + 0.005
+      r: Math.random() * 1.4 + 0.3,
+      a: Math.random(),
+      s: Math.random() * 0.015 + 0.004
     });
   }
 }
 
-function spawnShootingStar() {
-  if (!shootingStar && Math.random() < 0.015) {
-    shootingStar = {
-      x: Math.random() * canvas.width * 0.8 + canvas.width * 0.2,
-      y: Math.random() * canvas.height * 0.3,
-      len: Math.random() * 80 + 50,
-      speed: Math.random() * 8 + 7,
-      alpha: 1
-    };
-  }
-}
-
-function animateUniverse() {
+function draw() {
   ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-  // Twinkling Stars
-  stars.forEach((s) => {
-    s.alpha += s.speed;
-    if (s.alpha > 1 || s.alpha < 0.15) s.speed = -s.speed;
-
+  stars.forEach((st) => {
+    st.a += st.s;
+    if (st.a > 1 || st.a < 0.2) st.s = -st.s;
     ctx.beginPath();
-    ctx.arc(s.x, s.y, s.radius, 0, Math.PI * 2);
-    ctx.fillStyle = `rgba(255, 255, 255, ${s.alpha})`;
+    ctx.arc(st.x, st.y, st.r, 0, Math.PI * 2);
+    ctx.fillStyle = `rgba(255, 255, 255, ${st.a})`;
     ctx.fill();
   });
-
-  // Shooting Star
-  spawnShootingStar();
-  if (shootingStar) {
-    ctx.beginPath();
-    ctx.moveTo(shootingStar.x, shootingStar.y);
-    ctx.lineTo(shootingStar.x - shootingStar.len, shootingStar.y + shootingStar.len * 0.5);
-    ctx.strokeStyle = `rgba(56, 189, 248, ${shootingStar.alpha})`;
-    ctx.lineWidth = 2;
-    ctx.stroke();
-
-    shootingStar.x -= shootingStar.speed;
-    shootingStar.y += shootingStar.speed * 0.5;
-    shootingStar.alpha -= 0.02;
-
-    if (shootingStar.alpha <= 0) {
-      shootingStar = null;
-    }
-  }
-
-  requestAnimationFrame(animateUniverse);
+  requestAnimationFrame(draw);
 }
 
-window.addEventListener("resize", resizeCanvas);
-resizeCanvas();
-animateUniverse();
+window.addEventListener("resize", resize);
+resize();
+draw();
