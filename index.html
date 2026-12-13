@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>GMD Technologies | Web, App & Market Survey</title>
-  <link rel="icon" type="image/png" href="GMD_technologies_logo.png" />
+  <title>GMD Technologies | Web, App & Market Research Solutions</title>
+  <link rel="icon" type="image/png" href="GMD_technogies_logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -18,8 +18,9 @@
   <!-- Rocket Shutter Intro -->
   <div id="shutter" class="shutter">
     <div class="shutter-box">
-      <img src="GMD_technologies_logo.png" alt="GMD Logo" class="shutter-logo" onerror="this.style.display='none'; document.getElementById('shutterFallback').style.display='flex';" />
-      <div id="shutterFallback" class="logo-fallback" style="display:none;">GMD</div>
+      <div class="shutter-logo-wrap">
+        <img src="GMD_technogies_logo.png" alt="GMD Technologies Logo" class="shutter-logo" />
+      </div>
       <h2>GMD TECHNOLOGIES</h2>
       <div class="rocket-launch">🚀</div>
     </div>
@@ -35,11 +36,13 @@
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#" class="brand">
-        <img src="GMD_technologies_logo.png" alt="GMD Logo" class="nav-logo" onerror="this.style.display='none'; document.getElementById('navFallback').style.display='flex';" />
-        <div id="navFallback" class="nav-fallback" style="display:none;">GMD</div>
+        <img src="GMD_technogies_logo.png" alt="GMD Logo" class="nav-logo" />
         <span>GMD Technologies</span>
       </a>
-      <a href="#quick-chat" class="nav-btn">Quick Response ⚡</a>
+      <div class="nav-actions">
+        <a href="#quick-chat" class="nav-btn" data-en="Quick Response ⚡" data-hi="त्वरित संपर्क ⚡">Quick Response ⚡</a>
+        <button id="langBtn" class="lang-btn" onclick="toggleLanguage()" title="Switch Language">हिंदी</button>
+      </div>
     </div>
   </header>
 
@@ -48,19 +51,21 @@
 
     <!-- 1. Clean Hero Section -->
     <section class="hero">
-      <div class="top-tag">1 Hafte Mein Complete Website • Zero Hidden Charges</div>
+      <div class="top-tag" data-en="Complete Website in 1 Week • Zero Hidden Charges" data-hi="1 सप्ताह में पूरी वेबसाइट तैयार • कोई छुपा शुल्क नहीं">
+        Complete Website in 1 Week • Zero Hidden Charges
+      </div>
       <h1 class="magic-title" id="magicTitle">GMD Technologies</h1>
-      <p class="subtitle">
+      <p class="subtitle" data-en="Web Development • Android Apps • Domain, Hosting & SSL • Market Research & Survey" data-hi="वेब डेवलपमेंट • एंड्रॉइड ऐप्स • डोमेन, होस्टिंग और SSL • मार्केट रिसर्च एवं सर्वे">
         Web Development • Android Apps • Domain, Hosting & SSL • Market Research & Survey
       </p>
-      <p class="intro-text">
-        Sabse kam dam mein best mobile-supportive websites, apps aur ground-level market survey — poori transparency aur quick response ke saath.
+      <p class="intro-text" data-en="Best mobile-friendly websites, Android applications, and ground-level market surveys at the lowest prices — delivered with complete transparency and quick support." data-hi="सबसे कम दाम में बेहतरीन मोबाइल-फ्रेंडली वेबसाइट, एंड्रॉइड ऐप्स और ग्राउंड-लेवल मार्केट सर्वे — पूरी पारदर्शिता और त्वरित सहायता के साथ।">
+        Best mobile-friendly websites, Android applications, and ground-level market surveys at the lowest prices — delivered with complete transparency and quick support.
       </p>
       <div class="hero-btns">
-        <a href="https://wa.me/916264728320?text=Hello%20GMD%20Technologies,%20mujhe%20website/app/survey%20banwana%20hai." target="_blank" class="btn-primary">
+        <a href="https://wa.me/916264728320?text=Hello%20GMD%20Technologies,%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" class="btn-primary" data-en="💬 WhatsApp Quick Reply" data-hi="💬 व्हाट्सएप पर तुरंत बात करें">
           💬 WhatsApp Quick Reply
         </a>
-        <a href="tel:+916264728320" class="btn-secondary">
+        <a href="tel:+916264728320" class="btn-secondary" data-en="📞 Call: 6264728320" data-hi="📞 कॉल करें: 6264728320">
           📞 Call: 6264728320
         </a>
       </div>
@@ -68,45 +73,61 @@
 
     <!-- 2. Clean Dropdown Headings -->
     <section class="section-block">
-      <h2 class="block-title">Hamari Services & Details</h2>
+      <h2 class="block-title" data-en="Our Services & Details" data-hi="हमारी सेवाएं एवं विवरण">Our Services & Details</h2>
 
       <div class="drop-item">
         <button class="drop-btn" onclick="toggleDrop(this)">
-          <span>🌐 Website Development (1 Week Delivery + Domain, Hosting & SSL)</span>
+          <span data-en="🌐 Website Development (1-Week Delivery + Domain, Hosting & SSL)" data-hi="🌐 वेबसाइट डेवलपमेंट (1 सप्ताह में डिलीवरी + डोमेन, होस्टिंग और SSL)">
+            🌐 Website Development (1-Week Delivery + Domain, Hosting & SSL)
+          </span>
           <span class="arrow">▼</span>
         </button>
         <div class="drop-content">
-          <p>Sirf 1 hafte (7 din) ke andar aapki complete website live ho jati hai. Isme Domain, High-Speed Hosting aur SSL Security bhi hum dete hain. Mobile aur computer dono par best interface, zero hidden charges ke saath.</p>
+          <p data-en="Your complete website goes live within just 1 week (7 days). We also provide Domain Name, High-Speed Hosting, and SSL Security Certificate. Designed with a smooth mobile-responsive interface and zero hidden charges." data-hi="आपकी पूरी वेबसाइट मात्र 1 सप्ताह (7 दिनों) के भीतर लाइव हो जाती है। इसमें हम डोमेन नाम, हाई-स्पीड होस्टिंग और SSL सुरक्षा प्रमाणपत्र भी प्रदान करते हैं। मोबाइल-फ्रेंडली इंटरफ़ेस और शून्य छुपे शुल्क के साथ।">
+            Your complete website goes live within just 1 week (7 days). We also provide Domain Name, High-Speed Hosting, and SSL Security Certificate. Designed with a smooth mobile-responsive interface and zero hidden charges.
+          </p>
         </div>
       </div>
 
       <div class="drop-item">
         <button class="drop-btn" onclick="toggleDrop(this)">
-          <span>📱 Android App Development (Sabse Kam Dam Mein)</span>
+          <span data-en="📱 Android App Development (Most Affordable Pricing)" data-hi="📱 एंड्रॉइड ऐप डेवलपमेंट (सबसे किफायती दाम में)">
+            📱 Android App Development (Most Affordable Pricing)
+          </span>
           <span class="arrow">▼</span>
         </button>
         <div class="drop-content">
-          <p>Apne business, school, coaching ya shop ke liye fast aur smooth Android mobile app banwayein — sabse kam budget mein best quality ke saath.</p>
+          <p data-en="Get a fast, clean, and lightweight Android mobile application built for your business, school, coaching institute, or store at the lowest market price with top quality." data-hi="अपने व्यवसाय, स्कूल, कोचिंग संस्थान या दुकान के लिए तेज़ और सुगम एंड्रॉइड मोबाइल ऐप बनवाएं — बाजार में सबसे कम कीमत और उच्च गुणवत्ता के साथ।">
+            Get a fast, clean, and lightweight Android mobile application built for your business, school, coaching institute, or store at the lowest market price with top quality.
+          </p>
         </div>
       </div>
 
       <div class="drop-item">
         <button class="drop-btn" onclick="toggleDrop(this)">
-          <span>📊 Market Research & Field Survey</span>
+          <span data-en="📊 Market Research & Field Survey" data-hi="📊 मार्केट रिसर्च एवं फील्ड सर्वे">
+            📊 Market Research & Field Survey
+          </span>
           <span class="arrow">▼</span>
         </button>
         <div class="drop-content">
-          <p>Naye business ya expansion ke liye ground-level market survey, customer feedback aur accurate data report — hamari field team poori accuracy ke saath survey conduct karti hai.</p>
+          <p data-en="Make confident business decisions with ground-level market surveys, customer feedback collection, and structured data analysis conducted accurately by our field research team." data-hi="हमारी फील्ड रिसर्च टीम द्वारा सटीक रूप से किए गए ग्राउंड-लेवल मार्केट सर्वे, ग्राहक फीडबैक और डेटा विश्लेषण के साथ अपने व्यवसाय को आगे बढ़ाएं।">
+            Make confident business decisions with ground-level market surveys, customer feedback collection, and structured data analysis conducted accurately by our field research team.
+          </p>
         </div>
       </div>
 
       <div class="drop-item">
         <button class="drop-btn" onclick="toggleDrop(this)">
-          <span>🚀 About GMD Technologies</span>
+          <span data-en="🚀 About GMD Technologies" data-hi="🚀 GMD टेक्नोलॉजीज के बारे में">
+            🚀 About GMD Technologies
+          </span>
           <span class="arrow">▼</span>
         </button>
         <div class="drop-content">
-          <p>GMD Technologies ek reliable digital aur research agency hai. Hum kam budget mein high-quality websites, apps, domain-hosting-SSL aur market research provide karate hain taaki har business tezi se grow kar sake.</p>
+          <p data-en="GMD Technologies is a dedicated digital solutions and research agency helping businesses grow online affordably. From websites, mobile apps, domain, hosting, and SSL to ground-level market surveys, we deliver everything on time with fast support." data-hi="GMD टेक्नोलॉजीज एक विश्वसनीय डिजिटल समाधान और रिसर्च एजेंसी है जो व्यवसायों को किफायती दामों पर ऑनलाइन बढ़ने में मदद करती है। वेबसाइट, मोबाइल ऐप, डोमेन, होस्टिंग, SSL से लेकर मार्केट सर्वे तक हम सब कुछ समय पर प्रदान करते हैं।">
+            GMD Technologies is a dedicated digital solutions and research agency helping businesses grow online affordably. From websites, mobile apps, domain, hosting, and SSL to ground-level market surveys, we deliver everything on time with fast support.
+          </p>
         </div>
       </div>
     </section>
@@ -115,7 +136,9 @@
     <section class="section-block">
       <div class="ticker-bar">
         <span class="live-pill">LIVE</span>
-        <span>Aap Konsi Website Banwana Chahte Hain? (Click Karein)</span>
+        <span data-en="Which Website Would You Like to Build? (Click to Inquire)" data-hi="आप कौन सी वेबसाइट बनवाना चाहते हैं? (चुनने के लिए क्लिक करें)">
+          Which Website Would You Like to Build? (Click to Inquire)
+        </span>
       </div>
 
       <div class="slider-box">
@@ -162,7 +185,7 @@
             <p>📰 News Portal</p>
           </div>
 
-          <!-- Group 2 (Duplicate for smooth loop) -->
+          <!-- Group 2 (Duplicate for smooth infinite loop) -->
           <div class="slide-card" onclick="askCategory('Tour & Travel Website')">
             <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=360&q=70" alt="Tour and Travel" />
             <p>✈️ Tour & Travel</p>
@@ -209,63 +232,83 @@
 
     <!-- 4. Clean FAQ Section -->
     <section class="section-block">
-      <h2 class="block-title">Aksar Puche Jane Wale Sawal (FAQ)</h2>
+      <h2 class="block-title" data-en="Frequently Asked Questions (FAQ)" data-hi="अक्सर पूछे जाने वाले प्रश्न (FAQ)">
+        Frequently Asked Questions (FAQ)
+      </h2>
 
       <div class="drop-item">
         <button class="drop-btn" onclick="toggleDrop(this)">
-          <span>1. Website kitne din mein complete ho jati hai?</span>
+          <span data-en="1. How many days does it take to complete a website?" data-hi="1. वेबसाइट बनने में कितने दिन लगते हैं?">
+            1. How many days does it take to complete a website?
+          </span>
           <span class="arrow">▼</span>
         </button>
         <div class="drop-content">
-          <p>Aapki complete website sirf 1 hafte (7 din) ke andar bankar live ho jati hai.</p>
+          <p data-en="Your complete, responsive website is built and delivered live within just 1 week (7 days)." data-hi="आपकी पूरी रिस्पॉन्सिव वेबसाइट मात्र 1 सप्ताह (7 दिनों) के भीतर बनकर लाइव हो जाती है।">
+            Your complete, responsive website is built and delivered live within just 1 week (7 days).
+          </p>
         </div>
       </div>
 
       <div class="drop-item">
         <button class="drop-btn" onclick="toggleDrop(this)">
-          <span>2. Kya Domain, Hosting aur SSL bhi aap dete hain?</span>
+          <span data-en="2. Do you also provide Domain, Hosting, and SSL?" data-hi="2. क्या आप डोमेन, होस्टिंग और SSL भी प्रदान करते हैं?">
+            2. Do you also provide Domain, Hosting, and SSL?
+          </span>
           <span class="arrow">▼</span>
         </button>
         <div class="drop-content">
-          <p>Ji haan, Domain Name, Fast Hosting aur SSL Security Certificate sab kuch hum provide karate hain.</p>
+          <p data-en="Yes! We provide Domain Name registration, fast Web Hosting, and SSL security certificate all in one place." data-hi="जी हां! हम डोमेन नाम रजिस्ट्रेशन, तेज़ वेब होस्टिंग और SSL सुरक्षा प्रमाणपत्र सब कुछ एक ही स्थान पर प्रदान करते हैं।">
+            Yes! We provide Domain Name registration, fast Web Hosting, and SSL security certificate all in one place.
+          </p>
         </div>
       </div>
 
       <div class="drop-item">
         <button class="drop-btn" onclick="toggleDrop(this)">
-          <span>3. Kya koi hidden charge lagta hai?</span>
+          <span data-en="3. Are there any hidden charges later?" data-hi="3. क्या बाद में कोई छुपा हुआ शुल्क (Hidden Charge) लगता है?">
+            3. Are there any hidden charges later?
+          </span>
           <span class="arrow">▼</span>
         </button>
         <div class="drop-content">
-          <p>Bilkul nahi. Zero hidden charges hain—jo pehle bataya jata hai wahi final rehta hai, sabse kam dam mein.</p>
+          <p data-en="No, we maintain a strict Zero Hidden Charges policy. Everything is transparent and offered at the lowest price." data-hi="नहीं, हमारी नीति शून्य छुपे शुल्क (Zero Hidden Charges) की है। सब कुछ पूरी तरह पारदर्शी और सबसे कम दाम में उपलब्ध है।">
+            No, we maintain a strict Zero Hidden Charges policy. Everything is transparent and offered at the lowest price.
+          </p>
         </div>
       </div>
 
       <div class="drop-item">
         <button class="drop-btn" onclick="toggleDrop(this)">
-          <span>4. Kya website mobile par achhe se chalegi?</span>
+          <span data-en="4. Will the website work smoothly on mobile phones?" data-hi="4. क्या वेबसाइट मोबाइल फोन पर सुचारू रूप से चलेगी?">
+            4. Will the website work smoothly on mobile phones?
+          </span>
           <span class="arrow">▼</span>
         </button>
         <div class="drop-content">
-          <p>Ji haan, har website 100% mobile-friendly aur smooth interface ke saath banti hai.</p>
+          <p data-en="Yes, every website is built with a mobile-first interface so it loads fast and looks great on Android, iPhone, tablets, and desktops." data-hi="जी हां, हर वेबसाइट मोबाइल-फर्स्ट इंटरफ़ेस के साथ बनाई जाती है ताकि यह एंड्रॉइड, आईफोन, टैबलेट और कंप्यूटर सभी पर तेज़ और आकर्षक दिखे।">
+            Yes, every website is built with a mobile-first interface so it loads fast and looks great on Android, iPhone, tablets, and desktops.
+          </p>
         </div>
       </div>
     </section>
 
     <!-- 5. Quick Response & Contact Box -->
     <section id="quick-chat" class="contact-box">
-      <h2>Quick Response — Sampark Karein</h2>
-      <p>Apna naam likhein ya direct Call / WhatsApp / Email karein:</p>
+      <h2 data-en="Quick Response — Get in Touch" data-hi="त्वरित प्रतिक्रिया — संपर्क करें">Quick Response — Get in Touch</h2>
+      <p data-en="Enter your name or connect directly via Call, WhatsApp, or Email:" data-hi="अपना नाम दर्ज करें या सीधे कॉल, व्हाट्सएप या ईमेल के माध्यम से जुड़ें:">
+        Enter your name or connect directly via Call, WhatsApp, or Email:
+      </p>
 
       <div class="quick-row">
-        <input type="text" id="userName" placeholder="Aapka Naam" />
+        <input type="text" id="userName" placeholder="Your Name / Business Name" />
         <select id="userService">
-          <option value="Website (1 Week Delivery)">Website Banwani Hai</option>
-          <option value="Android App">Android App Banwana Hai</option>
+          <option value="Website Development (1-Week Delivery)">Website Development</option>
+          <option value="Android App Development">Android App Development</option>
           <option value="Domain, Hosting & SSL">Domain, Hosting & SSL</option>
-          <option value="Market Research & Survey">Market Research / Survey</option>
+          <option value="Market Research & Survey">Market Research & Survey</option>
         </select>
-        <button onclick="sendWhatsApp()" class="btn-primary">Send 🚀</button>
+        <button onclick="sendWhatsApp()" class="btn-primary" data-en="Send 🚀" data-hi="भेजें 🚀">Send 🚀</button>
       </div>
 
       <div class="direct-links">
