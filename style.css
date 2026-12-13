@@ -28,6 +28,7 @@ a, button, input, select {
   transform: translate(-50%, -50%) rotate(-45deg);
   transition: transform 0.08s ease-out;
   filter: drop-shadow(0 0 8px rgba(56, 189, 248, 0.9));
+  will-change: left, top, transform;
 }
 
 @media (hover: none) and (pointer: coarse) {
@@ -49,10 +50,12 @@ a, button, input, select {
   align-items: center;
   justify-content: center;
   transition: transform 1s cubic-bezier(0.76, 0, 0.24, 1);
+  will-change: transform;
 }
 
 .shutter.launch-up {
   transform: translateY(-105%);
+  pointer-events: none;
 }
 
 .shutter-box {
@@ -278,6 +281,12 @@ a, button, input, select {
   border-radius: 10px;
   font-weight: 700;
   font-size: 0.92rem;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.btn-primary:hover {
+  background: #059669;
+  transform: translateY(-2px);
 }
 
 .btn-secondary {
@@ -289,6 +298,12 @@ a, button, input, select {
   border-radius: 10px;
   font-weight: 600;
   font-size: 0.92rem;
+  transition: border-color 0.2s, transform 0.15s;
+}
+
+.btn-secondary:hover {
+  border-color: #38bdf8;
+  transform: translateY(-2px);
 }
 
 /* Section Blocks */
@@ -310,6 +325,11 @@ a, button, input, select {
   border-radius: 12px;
   margin-bottom: 12px;
   overflow: hidden;
+  transition: border-color 0.25s;
+}
+
+.drop-item:hover {
+  border-color: rgba(56, 189, 248, 0.45);
 }
 
 .drop-btn {
@@ -332,6 +352,7 @@ a, button, input, select {
   font-size: 0.75rem;
   color: #38bdf8;
   transition: transform 0.25s ease;
+  flex-shrink: 0;
 }
 
 .drop-item.active .arrow {
@@ -348,7 +369,7 @@ a, button, input, select {
 }
 
 .drop-item.active .drop-content {
-  max-height: 200px;
+  max-height: 220px;
   padding: 0 20px 18px 20px;
 }
 
@@ -382,6 +403,7 @@ a, button, input, select {
   gap: 14px;
   width: max-content;
   animation: slideLeft 32s linear infinite;
+  will-change: transform;
 }
 
 .slider-box:hover .slider-track {
@@ -400,6 +422,12 @@ a, button, input, select {
   border-radius: 12px;
   overflow: hidden;
   flex-shrink: 0;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.slide-card:hover {
+  transform: translateY(-3px);
+  border-color: #38bdf8;
 }
 
 .slide-card img {
@@ -407,6 +435,7 @@ a, button, input, select {
   height: 100px;
   object-fit: cover;
   display: block;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
 }
 
 .slide-card p {
@@ -454,6 +483,12 @@ a, button, input, select {
   border-radius: 10px;
   font-family: inherit;
   font-size: 0.9rem;
+  outline: none;
+}
+
+.quick-row input:focus,
+.quick-row select:focus {
+  border-color: #38bdf8;
 }
 
 .direct-links {
