@@ -7,7 +7,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com; script-src 'self' 'unsafe-inline';" />
   <title>GMD Technologies | Web, App & Market Research Solutions</title>
-  <meta name="description" content="GMD Technologies builds mobile-friendly websites in 1 week with Domain, Hosting & SSL, Android apps, graphics design, and ground-level market surveys at the lowest prices." />
+  <meta name="description" content="GMD Technologies Launch Offer: Complete mobile-friendly website at ₹1,500 for First 10 Customers Only with Free 1-Year .in Domain, Hosting, SSL & Business Email." />
   <link rel="icon" type="image/png" sizes="48x48" href="https://gmdtech.in/GMD_technogies_logo.png" />
   <link rel="icon" type="image/png" sizes="96x96" href="https://gmdtech.in/GMD_technogies_logo.png" />
   <link rel="apple-touch-icon" sizes="180x180" href="https://gmdtech.in/GMD_technogies_logo.png" />
@@ -53,6 +53,94 @@
     }
     .slide-card {
       user-select: none;
+    }
+
+    /* Launch Offer Banner Card (₹1,500 First 10 Customers Only) */
+    .launch-offer-card {
+      background: linear-gradient(135deg, rgba(6, 78, 59, 0.88), rgba(15, 23, 42, 0.92));
+      border: 1.5px solid rgba(249, 115, 22, 0.65);
+      border-radius: 18px;
+      padding: 24px 20px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(249, 115, 22, 0.16);
+      backdrop-filter: blur(10px);
+      position: relative;
+    }
+    .offer-limit-badge {
+      display: inline-block;
+      background: linear-gradient(90deg, #f97316, #ea580c);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.9px;
+      padding: 5px 14px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .offer-main-title {
+      font-size: clamp(1.35rem, 3.2vw, 1.85rem);
+      font-weight: 800;
+      color: #ffffff;
+      margin: 4px 0 6px;
+      line-height: 1.25;
+    }
+    .offer-price-highlight {
+      color: #fb923c;
+      font-family: 'Orbitron', sans-serif;
+    }
+    .offer-sub-note {
+      font-size: 0.88rem;
+      color: #cbd5e1;
+      margin: 0 auto 16px;
+      max-width: 600px;
+    }
+    .offer-features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 10px;
+      max-width: 760px;
+      margin: 0 auto 18px;
+      text-align: left;
+    }
+    .offer-feat-item {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 0.84rem;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .free-pill {
+      background: #ea580c;
+      color: #ffffff;
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 5px;
+      letter-spacing: 0.5px;
+      flex-shrink: 0;
+    }
+    .offer-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(90deg, #f97316, #ea580c);
+      color: #ffffff !important;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 12px 24px;
+      border-radius: 12px;
+      text-decoration: none;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .offer-cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(249, 115, 22, 0.35);
     }
 
     /* MP Online Coming Soon Box matching site theme */
@@ -146,22 +234,69 @@
 
     <!-- 1. Clean Hero Section -->
     <section class="hero">
-      <div class="top-tag" data-en="Complete Website in 1 Week • Zero Hidden Charges" data-hi="1 सप्ताह में पूरी वेबसाइट तैयार • कोई छुपा शुल्क नहीं">
-        Complete Website in 1 Week • Zero Hidden Charges
+      <div class="top-tag" data-en="🔥 Launch Offer: Complete Website at ₹1,500 • First 10 Customers Only" data-hi="🔥 लॉन्च ऑफर: पूरी वेबसाइट मात्र ₹1,500 में • केवल पहले 10 ग्राहकों के लिए">
+        🔥 Launch Offer: Complete Website at ₹1,500 • First 10 Customers Only
       </div>
       <h1 class="magic-title" id="magicTitle">GMD Technologies</h1>
       <p class="subtitle" data-en="Web Development • Android Apps • Domain, Hosting & SSL • Market Research & Survey" data-hi="वेब डेवलपमेंट • एंड्रॉइड ऐप्स • डोमेन, होस्टिंग और SSL • मार्केट रिसर्च एवं सर्वे">
         Web Development • Android Apps • Domain, Hosting & SSL • Market Research & Survey
       </p>
-      <p class="intro-text" data-en="Best mobile-friendly websites, Android applications, and ground-level market surveys at the lowest prices — delivered with complete transparency and quick support." data-hi="सबसे कम दाम में बेहतरीन मोबाइल-फ्रेंडली वेबसाइट, एंड्रॉइड ऐप्स और ग्राउंड-लेवल मार्केट सर्वे — पूरी पारदर्शिता और त्वरित सहायता के साथ।">
-        Best mobile-friendly websites, Android applications, and ground-level market surveys at the lowest prices — delivered with complete transparency and quick support.
+      <p class="intro-text" data-en="Best mobile-friendly websites, Android applications, and ground-level market surveys at the lowest prices — delivered in 1 week with complete transparency and quick support." data-hi="सबसे कम दाम में बेहतरीन मोबाइल-फ्रेंडली वेबसाइट, एंड्रॉइड ऐप्स और ग्राउंड-लेवल मार्केट सर्वे — 1 सप्ताह में डिलीवरी और त्वरित सहायता के साथ।">
+        Best mobile-friendly websites, Android applications, and ground-level market surveys at the lowest prices — delivered in 1 week with complete transparency and quick support.
       </p>
       <div class="hero-btns">
-        <a href="https://wa.me/916264728320?text=Hello%20GMD%20Technologies,%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener noreferrer" class="btn-primary" data-en="💬 WhatsApp Quick Reply" data-hi="💬 व्हाट्सएप पर तुरंत बात करें">
-          💬 WhatsApp Quick Reply
+        <a href="https://wa.me/916264728320?text=Hello%20GMD%20Technologies,%20I%20want%20to%20claim%20the%20%E2%82%B91,500%20Launch%20Offer%20Website%20(First%2010%20Customers)." target="_blank" rel="noopener noreferrer" class="btn-primary" data-en="💬 Claim ₹1,500 Offer" data-hi="💬 ₹1,500 ऑफर बुक करें">
+          💬 Claim ₹1,500 Offer
         </a>
         <a href="tel:+916264728320" class="btn-secondary" data-en="📞 Call: 6264728320" data-hi="📞 कॉल करें: 6264728320">
           📞 Call: 6264728320
+        </a>
+      </div>
+    </section>
+
+    <!-- 1B. Launch Offer Banner Section (First 10 Customers Only) -->
+    <section class="section-block" id="launch-offer">
+      <div class="launch-offer-card">
+        <span class="offer-limit-badge" data-en="⚡ FIRST 10 CUSTOMERS ONLY" data-hi="⚡ केवल पहले 10 ग्राहकों के लिए">
+          ⚡ FIRST 10 CUSTOMERS ONLY
+        </span>
+        <h2 class="offer-main-title">
+          <span data-en="LAUNCH OFFER: COMPLETE WEBSITE AT" data-hi="लॉन्च ऑफर: पूरी वेबसाइट मात्र">LAUNCH OFFER: COMPLETE WEBSITE AT</span>
+          <span class="offer-price-highlight">₹1,500</span>
+        </h2>
+        <p class="offer-sub-note" data-en="1-Week Delivery • Zero Hidden Charges • Everything Included in One Package:" data-hi="1 सप्ताह में डिलीवरी • कोई छुपा शुल्क नहीं • एक ही पैकेज में सब कुछ शामिल:">
+          1-Week Delivery • Zero Hidden Charges • Everything Included in One Package:
+        </p>
+
+        <div class="offer-features-grid">
+          <div class="offer-feat-item">
+            <span class="free-pill">FREE</span>
+            <span data-en="1-Year Domain (.in)" data-hi="1 साल का डोमेन (.in)">1-Year Domain (.in)</span>
+          </div>
+          <div class="offer-feat-item">
+            <span class="free-pill">FREE</span>
+            <span data-en="High-Speed Hosting" data-hi="हाई-स्पीड होस्टिंग">High-Speed Hosting</span>
+          </div>
+          <div class="offer-feat-item">
+            <span class="free-pill">FREE</span>
+            <span data-en="SSL Security Certificate" data-hi="SSL सुरक्षा प्रमाणपत्र">SSL Security Certificate</span>
+          </div>
+          <div class="offer-feat-item">
+            <span class="free-pill">FREE</span>
+            <span data-en="Business Email" data-hi="बिजनेस ईमेल">Business Email</span>
+          </div>
+          <div class="offer-feat-item">
+            <span class="free-pill">FREE</span>
+            <span data-en="WhatsApp Chat & SEO Setup" data-hi="व्हाट्सएप चैट और SEO सेटअप">WhatsApp Chat & SEO Setup</span>
+          </div>
+          <div class="offer-feat-item">
+            <span class="free-pill">FREE</span>
+            <span data-en="1-Year Support" data-hi="1 साल का सपोर्ट">1-Year Support</span>
+          </div>
+        </div>
+
+        <a href="https://wa.me/916264728320?text=Hello%20GMD%20Technologies,%20I%20want%20to%20book%20the%20%E2%82%B91,500%20Complete%20Website%20Launch%20Offer%20(First%2010%20Customers%20Only)." target="_blank" rel="noopener noreferrer" class="offer-cta-btn" data-en="🚀 Book Your ₹1,500 Slot Now" data-hi="🚀 अपना ₹1,500 स्लॉट अभी बुक करें">
+          🚀 Book Your ₹1,500 Slot Now
         </a>
       </div>
     </section>
@@ -172,14 +307,14 @@
 
       <div class="drop-item">
         <button type="button" class="drop-btn" onclick="toggleDrop(this)">
-          <span data-en="🌐 Website Development (1-Week Delivery + Domain, Hosting & SSL)" data-hi="🌐 वेबसाइट डेवलपमेंट (1 सप्ताह में डिलीवरी + डोमेन, होस्टिंग और SSL)">
-            🌐 Website Development (1-Week Delivery + Domain, Hosting & SSL)
+          <span data-en="🌐 Website Development (₹1,500 Launch Offer • 1-Week Delivery)" data-hi="🌐 वेबसाइट डेवलपमेंट (₹1,500 लॉन्च ऑफर • 1 सप्ताह में डिलीवरी)">
+            🌐 Website Development (₹1,500 Launch Offer • 1-Week Delivery)
           </span>
           <span class="arrow">▼</span>
         </button>
         <div class="drop-content">
-          <p data-en="Your complete website goes live within just 1 week (7 days). We also provide Domain Name, High-Speed Hosting, and SSL Security Certificate. Designed with a smooth mobile-responsive interface and zero hidden charges." data-hi="आपकी पूरी वेबसाइट मात्र 1 सप्ताह (7 दिनों) के भीतर लाइव हो जाती है। इसमें हम डोमेन नाम, हाई-स्पीड होस्टिंग और SSL सुरक्षा प्रमाणपत्र भी प्रदान करते हैं। मोबाइल-फ्रेंडली इंटरफ़ेस और शून्य छुपे शुल्क के साथ।">
-            Your complete website goes live within just 1 week (7 days). We also provide Domain Name, High-Speed Hosting, and SSL Security Certificate. Designed with a smooth mobile-responsive interface and zero hidden charges.
+          <p data-en="Your complete website goes live within just 1 week (7 days). Under our Launch Offer for the First 10 Customers Only, get a complete mobile-responsive website at ₹1,500 with Free 1-Year .in Domain, High-Speed Hosting, SSL Security Certificate, Business Email, WhatsApp Chat & SEO Setup, and 1-Year Support." data-hi="आपकी पूरी वेबसाइट मात्र 1 सप्ताह (7 दिनों) के भीतर लाइव हो जाती है। पहले 10 ग्राहकों के लिए विशेष लॉन्च ऑफर के तहत मात्र ₹1,500 में फ्री 1-साल का .in डोमेन, हाई-स्पीड होस्टिंग, SSL सर्टिफिकेट, बिजनेस ईमेल, व्हाट्सएप चैट, SEO सेटअप और 1 साल का सपोर्ट पाएं।">
+            Your complete website goes live within just 1 week (7 days). Under our Launch Offer for the First 10 Customers Only, get a complete mobile-responsive website at ₹1,500 with Free 1-Year .in Domain, High-Speed Hosting, SSL Security Certificate, Business Email, WhatsApp Chat & SEO Setup, and 1-Year Support.
           </p>
         </div>
       </div>
@@ -231,93 +366,93 @@
     <section class="section-block">
       <div class="ticker-bar">
         <span class="live-pill">LIVE</span>
-        <span data-en="Which Website Would You Like to Build? (Swipe or Click to Inquire)" data-hi="आप कौन सी वेबसाइट बनवाना चाहते हैं? (स्लाइड करें या क्लिक करें)">
-          Which Website Would You Like to Build? (Swipe or Click to Inquire)
+        <span data-en="Which Website Would You Like to Build at ₹1,500? (Swipe or Click)" data-hi="₹1,500 में आप कौन सी वेबसाइट बनवाना चाहते हैं? (स्लाइड करें या क्लिक करें)">
+          Which Website Would You Like to Build at ₹1,500? (Swipe or Click)
         </span>
       </div>
 
       <div class="slider-box">
         <div class="slider-track">
           <!-- Group 1 -->
-          <div class="slide-card" onclick="askCategory('Tour & Travel Website')">
+          <div class="slide-card" onclick="askCategory('Tour & Travel Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=360&q=70" alt="Tour and Travel" loading="lazy" onerror="imgFallback(this)" />
             <p>✈️ Tour & Travel</p>
           </div>
-          <div class="slide-card" onclick="askCategory('Hotel Booking Website')">
+          <div class="slide-card" onclick="askCategory('Hotel Booking Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=360&q=70" alt="Hotel Booking" loading="lazy" onerror="imgFallback(this)" />
             <p>🏨 Hotel Booking</p>
           </div>
-          <div class="slide-card" onclick="askCategory('E-Commerce Store')">
+          <div class="slide-card" onclick="askCategory('E-Commerce Store (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=360&q=70" alt="E-Commerce" loading="lazy" onerror="imgFallback(this)" />
             <p>🛒 E-Commerce</p>
           </div>
-          <div class="slide-card" onclick="askCategory('School & College Website')">
+          <div class="slide-card" onclick="askCategory('School & College Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=360&q=70" alt="School and College" loading="lazy" onerror="imgFallback(this)" />
             <p>🏫 School & College</p>
           </div>
-          <div class="slide-card" onclick="askCategory('Hospital & Clinic Website')">
+          <div class="slide-card" onclick="askCategory('Hospital & Clinic Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=360&q=70" alt="Hospital and Clinic" loading="lazy" onerror="imgFallback(this)" />
             <p>🏥 Hospital & Clinic</p>
           </div>
-          <div class="slide-card" onclick="askCategory('Real Estate Website')">
+          <div class="slide-card" onclick="askCategory('Real Estate Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=360&q=70" alt="Real Estate" loading="lazy" onerror="imgFallback(this)" />
             <p>🏢 Real Estate</p>
           </div>
-          <div class="slide-card" onclick="askCategory('Restaurant & Cafe Website')">
+          <div class="slide-card" onclick="askCategory('Restaurant & Cafe Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=360&q=70" alt="Restaurant" loading="lazy" onerror="imgFallback(this)" />
             <p>🍽️ Restaurant & Cafe</p>
           </div>
-          <div class="slide-card" onclick="askCategory('Coaching & Institute Website')">
+          <div class="slide-card" onclick="askCategory('Coaching & Institute Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=360&q=70" alt="Coaching" loading="lazy" onerror="imgFallback(this)" />
             <p>📚 Coaching & Institute</p>
           </div>
-          <div class="slide-card" onclick="askCategory('Gym & Fitness Website')">
+          <div class="slide-card" onclick="askCategory('Gym & Fitness Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=360&q=70" alt="Gym" loading="lazy" onerror="imgFallback(this)" />
             <p>💪 Gym & Fitness</p>
           </div>
-          <div class="slide-card" onclick="askCategory('News & Media Portal')">
+          <div class="slide-card" onclick="askCategory('News & Media Portal (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=360&q=70" alt="News Portal" loading="lazy" onerror="imgFallback(this)" />
             <p>📰 News Portal</p>
           </div>
 
           <!-- Group 2 (Duplicate for smooth infinite loop) -->
-          <div class="slide-card" onclick="askCategory('Tour & Travel Website')">
+          <div class="slide-card" onclick="askCategory('Tour & Travel Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=360&q=70" alt="Tour and Travel" loading="lazy" onerror="imgFallback(this)" />
             <p>✈️ Tour & Travel</p>
           </div>
-          <div class="slide-card" onclick="askCategory('Hotel Booking Website')">
+          <div class="slide-card" onclick="askCategory('Hotel Booking Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=360&q=70" alt="Hotel Booking" loading="lazy" onerror="imgFallback(this)" />
             <p>🏨 Hotel Booking</p>
           </div>
-          <div class="slide-card" onclick="askCategory('E-Commerce Store')">
+          <div class="slide-card" onclick="askCategory('E-Commerce Store (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=360&q=70" alt="E-Commerce" loading="lazy" onerror="imgFallback(this)" />
             <p>🛒 E-Commerce</p>
           </div>
-          <div class="slide-card" onclick="askCategory('School & College Website')">
+          <div class="slide-card" onclick="askCategory('School & College Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=360&q=70" alt="School and College" loading="lazy" onerror="imgFallback(this)" />
             <p>🏫 School & College</p>
           </div>
-          <div class="slide-card" onclick="askCategory('Hospital & Clinic Website')">
+          <div class="slide-card" onclick="askCategory('Hospital & Clinic Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=360&q=70" alt="Hospital and Clinic" loading="lazy" onerror="imgFallback(this)" />
             <p>🏥 Hospital & Clinic</p>
           </div>
-          <div class="slide-card" onclick="askCategory('Real Estate Website')">
+          <div class="slide-card" onclick="askCategory('Real Estate Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=360&q=70" alt="Real Estate" loading="lazy" onerror="imgFallback(this)" />
             <p>🏢 Real Estate</p>
           </div>
-          <div class="slide-card" onclick="askCategory('Restaurant & Cafe Website')">
+          <div class="slide-card" onclick="askCategory('Restaurant & Cafe Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=360&q=70" alt="Restaurant" loading="lazy" onerror="imgFallback(this)" />
             <p>🍽️ Restaurant & Cafe</p>
           </div>
-          <div class="slide-card" onclick="askCategory('Coaching & Institute Website')">
+          <div class="slide-card" onclick="askCategory('Coaching & Institute Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=360&q=70" alt="Coaching" loading="lazy" onerror="imgFallback(this)" />
             <p>📚 Coaching & Institute</p>
           </div>
-          <div class="slide-card" onclick="askCategory('Gym & Fitness Website')">
+          <div class="slide-card" onclick="askCategory('Gym & Fitness Website (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=360&q=70" alt="Gym" loading="lazy" onerror="imgFallback(this)" />
             <p>💪 Gym & Fitness</p>
           </div>
-          <div class="slide-card" onclick="askCategory('News & Media Portal')">
+          <div class="slide-card" onclick="askCategory('News & Media Portal (₹1,500 Launch Offer)')">
             <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=360&q=70" alt="News Portal" loading="lazy" onerror="imgFallback(this)" />
             <p>📰 News Portal</p>
           </div>
@@ -443,28 +578,28 @@
 
       <div class="drop-item">
         <button type="button" class="drop-btn" onclick="toggleDrop(this)">
-          <span data-en="1. How many days does it take to complete a website?" data-hi="1. वेबसाइट बनने में कितने दिन लगते हैं?">
-            1. How many days does it take to complete a website?
+          <span data-en="1. What is included in the ₹1,500 Launch Offer?" data-hi="1. ₹1,500 के लॉन्च ऑफर में क्या-क्या शामिल है?">
+            1. What is included in the ₹1,500 Launch Offer?
           </span>
           <span class="arrow">▼</span>
         </button>
         <div class="drop-content">
-          <p data-en="Your complete, responsive website is built and delivered live within just 1 week (7 days)." data-hi="आपकी पूरी रिस्पॉन्सिव वेबसाइट मात्र 1 सप्ताह (7 दिनों) के भीतर बनकर लाइव हो जाती है।">
-            Your complete, responsive website is built and delivered live within just 1 week (7 days).
+          <p data-en="For our First 10 Customers Only, you get a complete responsive website delivered in 1 week along with Free 1-Year .in Domain, High-Speed Hosting, SSL Security Certificate, Business Email, WhatsApp Chat & SEO Setup, and 1-Year Support." data-hi="केवल पहले 10 ग्राहकों के लिए, आपको 1 सप्ताह में पूरी रिस्पॉन्सिव वेबसाइट के साथ फ्री 1-साल का .in डोमेन, हाई-स्पीड होस्टिंग, SSL सर्टिफिकेट, बिजनेस ईमेल, व्हाट्सएप चैट, SEO सेटअप और 1 साल का सपोर्ट मिलता है।">
+            For our First 10 Customers Only, you get a complete responsive website delivered in 1 week along with Free 1-Year .in Domain, High-Speed Hosting, SSL Security Certificate, Business Email, WhatsApp Chat & SEO Setup, and 1-Year Support.
           </p>
         </div>
       </div>
 
       <div class="drop-item">
         <button type="button" class="drop-btn" onclick="toggleDrop(this)">
-          <span data-en="2. Do you also provide Domain, Hosting, and SSL?" data-hi="2. क्या आप डोमेन, होस्टिंग और SSL भी प्रदान करते हैं?">
-            2. Do you also provide Domain, Hosting, and SSL?
+          <span data-en="2. How many days does it take to complete a website?" data-hi="2. वेबसाइट बनने में कितने दिन लगते हैं?">
+            2. How many days does it take to complete a website?
           </span>
           <span class="arrow">▼</span>
         </button>
         <div class="drop-content">
-          <p data-en="Yes! We provide Domain Name registration, fast Web Hosting, and SSL security certificate all in one place." data-hi="जी हां! हम डोमेन नाम रजिस्ट्रेशन, तेज़ वेब होस्टिंग और SSL सुरक्षा प्रमाणपत्र सब कुछ एक ही स्थान पर प्रदान करते हैं।">
-            Yes! We provide Domain Name registration, fast Web Hosting, and SSL security certificate all in one place.
+          <p data-en="Your complete, responsive website is built and delivered live within just 1 week (7 days)." data-hi="आपकी पूरी रिस्पॉन्सिव वेबसाइट मात्र 1 सप्ताह (7 दिनों) के भीतर बनकर लाइव हो जाती है।">
+            Your complete, responsive website is built and delivered live within just 1 week (7 days).
           </p>
         </div>
       </div>
@@ -508,6 +643,7 @@
       <div class="quick-row">
         <input type="text" id="userName" maxlength="60" placeholder="Your Name / Business Name" />
         <select id="userService">
+          <option value="₹1,500 Complete Website Launch Offer (First 10 Customers)">₹1,500 Website Launch Offer (1st 10 Only)</option>
           <option value="Website Development (1-Week Delivery)">Website Development</option>
           <option value="Android App Development">Android App Development</option>
           <option value="Graphics Design & Video Editing">Graphics Design & Video Editing</option>
